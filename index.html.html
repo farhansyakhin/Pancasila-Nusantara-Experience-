@@ -1,0 +1,4231 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masihkah Pancasila Hidup di Tengah Generasi Muda? | PANCASILA — The Soul of Indonesia</title>
+  <meta name="description" content="Media edukasi digital interaktif mengenai sejarah, makna simbol, dan implementasi nilai-nilai Pancasila bagi generasi muda. Proyek UAS Politeknik Negeri Medan." />
+
+  <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & SYSTEM VARIABLES
+       ========================================================================== */
+    :root {
+      --navy-900: #0B1628;
+      --navy-800: #0F1E36;
+      --navy-700: #162947;
+      --ivory-100: #FAF7F2;
+      --ivory-200: #F3EFE6;
+      --ivory-300: #EAE4D7;
+      --red-600: #B8292F;
+      --red-700: #9E1F24;
+      --red-soft: rgba(184, 41, 47, 0.08);
+      --gold-500: #C59B27;
+      --gold-400: #D4AF37;
+      --gold-soft: rgba(197, 155, 39, 0.14);
+      --gray-200: #E5E2DC;
+      --gray-500: #6B7280;
+      --gray-700: #374151;
+      --white: #FFFFFF;
+
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 32px;
+
+      --shadow-sm: 0 2px 10px rgba(15, 30, 54, 0.05);
+      --shadow-md: 0 12px 30px rgba(15, 30, 54, 0.08);
+      --shadow-lg: 0 24px 48px rgba(15, 30, 54, 0.14);
+      --transition-base: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ==========================================================================
+       2. RESET, ACCESSIBILITY & BASE TYPOGRAPHY
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--ivory-100);
+      color: var(--navy-800);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg, canvas {
+      max-width: 100%;
+      display: block;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold-500);
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 2rem;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--red-600);
+      margin-bottom: 0.75rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background-color: var(--gold-500);
+      display: inline-block;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3.8vw, 2.85rem);
+      font-weight: 700;
+      line-height: 1.18;
+      color: var(--navy-800);
+      letter-spacing: -0.015em;
+    }
+
+    .section-subtitle {
+      font-size: clamp(1rem, 1.4vw, 1.125rem);
+      color: var(--gray-700);
+      max-width: 680px;
+      margin-top: 0.85rem;
+    }
+
+    section {
+      padding: 5rem 0;
+      position: relative;
+    }
+
+    @media (min-width: 1024px) {
+      section {
+        padding: 6.5rem 0;
+      }
+    }
+
+    /* ==========================================================================
+       3. TOP PROGRESS BAR & STICKY NAVIGATION
+       ========================================================================== */
+    .scroll-progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(15, 30, 54, 0.08);
+      z-index: 1100;
+    }
+
+    .scroll-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--red-600), var(--gold-500));
+      transition: width 0.1s linear;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 4px;
+      z-index: 1000;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--gray-200);
+      transition: box-shadow var(--transition-base);
+    }
+
+    .navbar.scrolled {
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 1rem;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      color: var(--navy-800);
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--navy-800);
+      color: var(--gold-400);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.05rem;
+      border: 1px solid var(--gold-500);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+    }
+
+    @media (min-width: 1024px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-link {
+      padding: 0.5rem 0.78rem;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--gray-700);
+      border-radius: var(--radius-sm);
+      position: relative;
+      transition: color var(--transition-base), background var(--transition-base);
+    }
+
+    .nav-link:hover {
+      color: var(--navy-800);
+      background: var(--ivory-200);
+    }
+
+    .nav-link.active {
+      color: var(--red-600);
+      background: var(--red-soft);
+    }
+
+    .nav-link.active::after {
+      content: "";
+      position: absolute;
+      bottom: 4px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 16px;
+      height: 2.5px;
+      border-radius: 2px;
+      background: var(--red-600);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .reading-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 0.75rem;
+      border-radius: 999px;
+      background: var(--navy-800);
+      color: var(--ivory-100);
+      font-size: 0.76rem;
+      font-weight: 600;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+    }
+
+    .reading-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold-400);
+    }
+
+    .mobile-menu-btn {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--gray-200);
+      color: var(--navy-800);
+      background: var(--white);
+    }
+
+    @media (min-width: 1024px) {
+      .mobile-menu-btn {
+        display: none;
+      }
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: var(--ivory-100);
+      border-bottom: 1px solid var(--gray-200);
+      padding: 1rem 1.25rem 1.5rem;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer-list {
+      list-style: none;
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    .mobile-drawer-list a {
+      display: block;
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--navy-800);
+    }
+
+    .mobile-drawer-list a.active {
+      background: var(--red-soft);
+      color: var(--red-600);
+    }
+
+    /* ==========================================================================
+       4. BUTTONS
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.88rem 1.55rem;
+      border-radius: var(--radius-md);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform var(--transition-base), box-shadow var(--transition-base), background var(--transition-base);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--red-600);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(184, 41, 47, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--red-700);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(184, 41, 47, 0.32);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--navy-800);
+      border: 1.5px solid var(--navy-800);
+    }
+
+    .btn-secondary:hover {
+      background: var(--navy-800);
+      color: var(--ivory-100);
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
+       5. HERO SECTION
+       ========================================================================== */
+    .hero {
+      padding: 3.5rem 0 5rem;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(197, 155, 39, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 12% 85%, rgba(184, 41, 47, 0.07) 0%, transparent 45%),
+        var(--ivory-100);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(15, 30, 54, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 30, 54, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      background: var(--ivory-200);
+      border: 1px solid var(--gold-500);
+      color: var(--navy-800);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.35rem, 5.2vw, 4.1rem);
+      font-weight: 800;
+      line-height: 1.08;
+      color: var(--navy-800);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-title span.accent-red {
+      color: var(--red-600);
+      font-style: italic;
+    }
+
+    .hero-question {
+      margin-top: 1.15rem;
+      font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+      font-weight: 700;
+      color: var(--navy-700);
+      border-left: 4px solid var(--gold-500);
+      padding-left: 1rem;
+    }
+
+    .hero-desc {
+      margin-top: 1rem;
+      font-size: 1.02rem;
+      color: var(--gray-700);
+      max-width: 580px;
+    }
+
+    .hero-cta-group {
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .hero-metrics {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--gray-200);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+
+    .metric-item strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--navy-800);
+    }
+
+    .metric-item span {
+      font-size: 0.8rem;
+      color: var(--gray-500);
+      font-weight: 500;
+    }
+
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .garuda-medallion {
+      position: relative;
+      width: 100%;
+      max-width: 430px;
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, var(--navy-700), var(--navy-900));
+      border: 3px solid var(--gold-500);
+      box-shadow: var(--shadow-lg), inset 0 0 40px rgba(212, 175, 55, 0.18);
+      display: grid;
+      place-items: center;
+      padding: 2.25rem;
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    .garuda-medallion img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.45));
+      position: relative;
+      z-index: 2;
+    }
+
+    .garuda-medallion::after {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border-radius: 50%;
+      border: 1px dashed rgba(212, 175, 55, 0.45);
+      pointer-events: none;
+    }
+
+    .medallion-caption {
+      position: absolute;
+      bottom: -14px;
+      background: var(--ivory-100);
+      border: 1.5px solid var(--gold-500);
+      color: var(--navy-800);
+      padding: 0.45rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .stagger-in {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: revealUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .stagger-1 { animation-delay: 0.08s; }
+    .stagger-2 { animation-delay: 0.18s; }
+    .stagger-3 { animation-delay: 0.28s; }
+    .stagger-4 { animation-delay: 0.38s; }
+    .stagger-5 { animation-delay: 0.48s; }
+
+    @keyframes revealUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ==========================================================================
+       6. SECTION 2: INTRODUCTION — MEMAHAMI PANCASILA & INTERACTIVE AV PLAYER
+       ========================================================================== */
+    .intro-section {
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .intro-bento {
+      margin-top: 2.75rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.35rem;
+    }
+
+    @media (min-width: 768px) {
+      .intro-bento {
+        grid-template-columns: repeat(12, 1fr);
+      }
+      .bento-etymology { grid-column: span 7; }
+      .bento-grundnorm { grid-column: span 5; }
+      .bento-ideology { grid-column: span 5; }
+      .bento-society { grid-column: span 7; }
+    }
+
+    .bento-box {
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      border: 1px solid var(--gray-200);
+      transition: transform var(--transition-base), box-shadow var(--transition-base);
+    }
+
+    .bento-box:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .bento-etymology {
+      background: var(--ivory-100);
+      border-left: 5px solid var(--red-600);
+    }
+
+    .bento-grundnorm {
+      background: var(--navy-800);
+      color: var(--ivory-100);
+      border-color: var(--navy-700);
+    }
+
+    .bento-ideology {
+      background: var(--ivory-200);
+      border-top: 4px solid var(--gold-500);
+    }
+
+    .bento-society {
+      background: var(--white);
+      border: 1.5px solid var(--navy-800);
+    }
+
+    .bento-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.28rem 0.65rem;
+      border-radius: 6px;
+      margin-bottom: 0.9rem;
+    }
+
+    .bento-etymology .bento-tag { background: var(--red-soft); color: var(--red-600); }
+    .bento-grundnorm .bento-tag { background: rgba(212, 175, 55, 0.2); color: var(--gold-400); }
+    .bento-ideology .bento-tag { background: var(--gold-soft); color: var(--navy-800); }
+    .bento-society .bento-tag { background: var(--ivory-200); color: var(--navy-800); }
+
+    .bento-box h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .bento-grundnorm h3 {
+      color: var(--gold-400);
+    }
+
+    .bento-list {
+      margin-top: 0.85rem;
+      padding-left: 1.15rem;
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.94rem;
+    }
+
+    /* Interactive Animated Documentary Showcase (100% Self-Contained) */
+    .video-showcase {
+      margin-top: 3.5rem;
+      background: var(--navy-900);
+      border-radius: var(--radius-xl);
+      padding: 1.5rem;
+      color: var(--ivory-100);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      box-shadow: var(--shadow-lg);
+    }
+
+    @media (min-width: 768px) {
+      .video-showcase {
+        padding: 2.25rem;
+      }
+    }
+
+    .video-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .av-stage-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      min-height: 260px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: #060D18;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .av-stage-container canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Initial Poster Overlay before clicking Play */
+    .video-poster-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(11, 22, 40, 0.90), rgba(158, 31, 36, 0.76)),
+        radial-gradient(circle at center, rgba(212, 175, 55, 0.25), transparent 70%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+      z-index: 4;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    .video-poster-overlay.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .play-trigger-btn {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: var(--gold-500);
+      color: var(--navy-900);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 0 12px rgba(212, 175, 55, 0.22);
+      transition: transform var(--transition-base), background var(--transition-base);
+      margin-bottom: 1rem;
+    }
+
+    .play-trigger-btn:hover {
+      transform: scale(1.08);
+      background: var(--gold-400);
+    }
+
+    /* Live Subtitle Banner over Canvas */
+    .av-subtitle-overlay {
+      position: absolute;
+      left: 50%;
+      bottom: 1rem;
+      transform: translateX(-50%);
+      width: min(92%, 760px);
+      background: rgba(11, 22, 40, 0.86);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: var(--radius-md);
+      padding: 0.75rem 1.1rem;
+      text-align: center;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .av-subtitle-overlay p {
+      font-size: clamp(0.82rem, 1.4vw, 0.98rem);
+      color: var(--ivory-100);
+      line-height: 1.45;
+    }
+
+    /* Custom Player Controls Bar */
+    .av-controls-bar {
+      margin-top: 1rem;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .av-ctrl-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-sm);
+      background: var(--gold-500);
+      color: var(--navy-900);
+      font-size: 0.84rem;
+      font-weight: 700;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .av-ctrl-btn:hover {
+      background: var(--gold-400);
+    }
+
+    .av-ctrl-btn.secondary {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--ivory-100);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .av-ctrl-btn.secondary:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .av-progress-wrap {
+      flex: 1 1 200px;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .av-progress-track {
+      flex: 1;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .av-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--red-600), var(--gold-400));
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    .av-time-label {
+      font-variant-numeric: tabular-nums;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: rgba(250, 247, 242, 0.85);
+      min-width: 84px;
+      text-align: right;
+    }
+
+    .storyboard-chapters {
+      margin-top: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .chapter-chip {
+      text-align: left;
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--ivory-100);
+      transition: background var(--transition-base), border-color var(--transition-base);
+    }
+
+    .chapter-chip:hover, .chapter-chip.active {
+      background: rgba(212, 175, 55, 0.16);
+      border-color: var(--gold-400);
+    }
+
+    .chapter-chip small {
+      display: block;
+      color: var(--gold-400);
+      font-weight: 700;
+      font-size: 0.72rem;
+    }
+
+    /* ==========================================================================
+       7. SECTION 3: HISTORICAL JOURNEY — INTERACTIVE TIMELINE
+       ========================================================================== */
+    .history-section {
+      background: var(--ivory-100);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .timeline-track {
+      margin-top: 2.75rem;
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+    }
+
+    @media (min-width: 768px) {
+      .timeline-track {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.25rem;
+      }
+    }
+
+    .timeline-node {
+      text-align: left;
+      padding: 1.15rem 1.2rem;
+      border-radius: var(--radius-md);
+      background: var(--white);
+      border: 1.5px solid var(--gray-200);
+      transition: all var(--transition-base);
+      position: relative;
+    }
+
+    .timeline-node:hover {
+      border-color: var(--gold-500);
+      transform: translateY(-2px);
+    }
+
+    .timeline-node.active {
+      background: var(--navy-800);
+      color: var(--ivory-100);
+      border-color: var(--navy-800);
+      box-shadow: var(--shadow-md);
+    }
+
+    .timeline-node .node-date {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--red-600);
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline-node.active .node-date {
+      color: var(--gold-400);
+    }
+
+    .timeline-node .node-label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.94rem;
+      line-height: 1.35;
+    }
+
+    .timeline-stage {
+      margin-top: 1.75rem;
+      background: var(--white);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 900px) {
+      .timeline-stage {
+        grid-template-columns: 0.85fr 1.15fr;
+      }
+    }
+
+    .timeline-art-panel {
+      background: var(--navy-800);
+      color: var(--ivory-100);
+      padding: 2.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    @media (min-width: 900px) {
+      .timeline-art-panel {
+        border-bottom: none;
+        border-right: 1px solid var(--gray-200);
+      }
+    }
+
+    .timeline-content-panel {
+      padding: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .timeline-content-panel {
+        padding: 2.75rem;
+      }
+    }
+
+    .figures-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.65rem;
+    }
+
+    .figure-chip {
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      background: var(--ivory-200);
+      color: var(--navy-800);
+      font-size: 0.82rem;
+      font-weight: 600;
+      border: 1px solid var(--gray-200);
+    }
+
+    .timeline-controls {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--gray-200);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    /* ==========================================================================
+       8. SECTION 4: FIVE PRINCIPLES — DISTINCT SILA EXPLORER
+       ========================================================================== */
+    .sila-section {
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .sila-nav-bar {
+      margin-top: 2.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .sila-tab-btn {
+      flex: 1 1 160px;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius-md);
+      background: var(--ivory-100);
+      border: 1.5px solid var(--gray-200);
+      color: var(--navy-800);
+      font-weight: 700;
+      font-size: 0.88rem;
+      transition: all var(--transition-base);
+    }
+
+    .sila-tab-btn:hover {
+      border-color: var(--gold-500);
+    }
+
+    .sila-tab-btn.active {
+      background: var(--red-600);
+      color: var(--white);
+      border-color: var(--red-600);
+      box-shadow: 0 8px 20px rgba(184, 41, 47, 0.22);
+    }
+
+    .sila-num-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(15, 30, 54, 0.1);
+      display: grid;
+      place-items: center;
+      font-size: 0.8rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .sila-tab-btn.active .sila-num-badge {
+      background: var(--white);
+      color: var(--red-600);
+    }
+
+    .sila-stage-wrapper {
+      margin-top: 2rem;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-md);
+      transition: all 0.35s ease;
+    }
+
+    .sila-layout-1 {
+      background: linear-gradient(180deg, var(--navy-900) 0%, var(--navy-800) 42%, var(--ivory-100) 42.2%, var(--ivory-100) 100%);
+      padding: 2.5rem 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .sila-layout-1 { padding: 3.5rem; }
+    }
+
+    .sila-layout-1 .sila-hero-center {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 2.5rem;
+      color: var(--ivory-100);
+    }
+
+    .sila-layout-1 .sila-emblem-box {
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 1.25rem;
+      border-radius: 24px;
+      background: #090D16;
+      border: 2px solid var(--gold-400);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .sila-layout-1 .sila-columns-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 900px) {
+      .sila-layout-1 .sila-columns-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .sila-layout-2 {
+      background: var(--ivory-100);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 900px) {
+      .sila-layout-2 { grid-template-columns: 340px 1fr; }
+    }
+
+    .sila-layout-2 .sila-side-pillar {
+      background: var(--red-700);
+      color: var(--ivory-100);
+      padding: 2.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sila-layout-2 .sila-main-body {
+      padding: 2.5rem;
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .sila-layout-3 {
+      background: var(--ivory-200);
+      padding: 2.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .sila-layout-3 { padding: 3rem; }
+    }
+
+    .sila-layout-3 .canopy-banner {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      border-left: 6px solid var(--navy-800);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .sila-layout-3 .canopy-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .sila-layout-3 .canopy-grid { grid-template-columns: 1.1fr 0.9fr; }
+    }
+
+    .sila-layout-4 {
+      background: var(--white);
+      padding: 2.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .sila-layout-4 { padding: 3rem; }
+    }
+
+    .sila-layout-4 .forum-top {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      padding-bottom: 2rem;
+      border-bottom: 2px solid var(--ivory-200);
+      align-items: center;
+    }
+
+    @media (min-width: 820px) {
+      .sila-layout-4 .forum-top { grid-template-columns: 1fr 220px; }
+    }
+
+    .sila-layout-4 .forum-bottom {
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 820px) {
+      .sila-layout-4 .forum-bottom { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .sila-layout-5 {
+      background: linear-gradient(135deg, var(--ivory-100) 0%, var(--ivory-200) 100%);
+      padding: 2.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .sila-layout-5 { padding: 3rem; }
+    }
+
+    .sila-layout-5 .equilibrium-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      background: var(--navy-800);
+      color: var(--ivory-100);
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      margin-bottom: 1.75rem;
+    }
+
+    .sila-layout-5 .equilibrium-scales {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 820px) {
+      .sila-layout-5 .equilibrium-scales { grid-template-columns: 1fr 1fr; }
+    }
+
+    .sila-detail-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+    }
+
+    .sila-detail-card h4 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--red-600);
+      margin-bottom: 0.6rem;
+    }
+
+    .gen-z-callout {
+      background: var(--gold-soft);
+      border: 1.5px solid var(--gold-500);
+      border-radius: var(--radius-md);
+      padding: 1.4rem 1.5rem;
+    }
+
+    .gen-z-callout h4 {
+      color: var(--navy-900);
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.45rem;
+    }
+
+    .sila-footer-nav {
+      margin-top: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    /* ==========================================================================
+       9. SECTION 5: GARUDA EXPLORER — INTERACTIVE HOTSPOTS
+       ========================================================================== */
+    .garuda-section {
+      background: var(--navy-900);
+      color: var(--ivory-100);
+    }
+
+    .garuda-section .section-title {
+      color: var(--ivory-100);
+    }
+
+    .garuda-section .section-subtitle {
+      color: rgba(250, 247, 242, 0.78);
+    }
+
+    .garuda-explorer-grid {
+      margin-top: 3rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .garuda-explorer-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+    }
+
+    .garuda-canvas-box {
+      position: relative;
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      aspect-ratio: 1 / 1.06;
+      background: radial-gradient(circle at center, rgba(212, 175, 55, 0.16), rgba(11, 22, 40, 0.96));
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-lg);
+      display: grid;
+      place-items: center;
+    }
+
+    .garuda-explorer-img {
+      width: 92%;
+      height: 92%;
+      object-fit: contain;
+      filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.5));
+      user-select: none;
+      pointer-events: none;
+    }
+
+    .hotspot-pin {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--red-600);
+      color: var(--white);
+      border: 2.5px solid var(--gold-400);
+      font-size: 0.78rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 0 6px rgba(184, 41, 47, 0.35);
+      transition: transform 0.25s ease, background 0.25s ease;
+      z-index: 5;
+    }
+
+    .hotspot-pin:hover, .hotspot-pin.active {
+      transform: translate(-50%, -50%) scale(1.2);
+      background: var(--gold-500);
+      color: var(--navy-900);
+      box-shadow: 0 0 0 8px rgba(212, 175, 55, 0.35);
+    }
+
+    .garuda-inspector {
+      background: var(--navy-800);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: var(--radius-xl);
+      padding: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .garuda-inspector {
+        padding: 2.5rem;
+      }
+    }
+
+    .hotspot-pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hotspot-pill {
+      padding: 0.42rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--ivory-100);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      transition: all 0.2s ease;
+    }
+
+    .hotspot-pill.active, .hotspot-pill:hover {
+      background: var(--gold-500);
+      color: var(--navy-900);
+      border-color: var(--gold-500);
+    }
+
+    .inspector-meta {
+      margin-top: 1.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      font-size: 0.85rem;
+    }
+
+    .inspector-meta span {
+      display: block;
+      color: var(--gold-400);
+      font-weight: 700;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* ==========================================================================
+       10. SECTION 6: PANCASILA IN ACTION — SCENARIO SIMULATOR
+       ========================================================================== */
+    .action-section {
+      background: var(--ivory-100);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .category-tabs {
+      margin-top: 2.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .cat-btn {
+      padding: 0.65rem 1.1rem;
+      border-radius: 999px;
+      background: var(--white);
+      border: 1.5px solid var(--gray-200);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy-800);
+      transition: all var(--transition-base);
+    }
+
+    .cat-btn:hover {
+      border-color: var(--navy-800);
+    }
+
+    .cat-btn.active {
+      background: var(--navy-800);
+      color: var(--ivory-100);
+      border-color: var(--navy-800);
+    }
+
+    .scenario-card {
+      margin-top: 1.75rem;
+      background: var(--white);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-md);
+      padding: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .scenario-card {
+        padding: 2.75rem;
+      }
+    }
+
+    .scenario-options {
+      margin-top: 1.5rem;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .scenario-opt-btn {
+      width: 100%;
+      text-align: left;
+      padding: 1.1rem 1.35rem;
+      border-radius: var(--radius-md);
+      background: var(--ivory-100);
+      border: 1.5px solid var(--gray-200);
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--navy-800);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      transition: all 0.2s ease;
+    }
+
+    .scenario-opt-btn:hover {
+      border-color: var(--gold-500);
+      background: var(--ivory-200);
+    }
+
+    .scenario-opt-btn.selected-best {
+      background: rgba(22, 101, 52, 0.1);
+      border-color: #15803D;
+      color: #14532D;
+    }
+
+    .scenario-opt-btn.selected-warn {
+      background: rgba(180, 83, 9, 0.1);
+      border-color: #B45309;
+      color: #78350F;
+    }
+
+    .scenario-opt-btn.selected-bad {
+      background: var(--red-soft);
+      border-color: var(--red-600);
+      color: var(--red-700);
+    }
+
+    .scenario-feedback {
+      margin-top: 1.5rem;
+      padding: 1.4rem 1.5rem;
+      border-radius: var(--radius-md);
+      background: var(--ivory-200);
+      border-left: 5px solid var(--navy-800);
+      display: none;
+    }
+
+    .scenario-feedback.visible {
+      display: block;
+      animation: revealUp 0.35s ease forwards;
+    }
+
+    /* ==========================================================================
+       11. SECTION 7: KNOWLEDGE CHALLENGE — 10-QUESTION INTERACTIVE QUIZ
+       ========================================================================== */
+    .quiz-section {
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .quiz-shell {
+      margin-top: 2.5rem;
+      max-width: 860px;
+      margin-left: auto;
+      margin-right: auto;
+      background: var(--ivory-100);
+      border-radius: var(--radius-xl);
+      border: 1.5px solid var(--gray-200);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .quiz-topbar {
+      background: var(--navy-800);
+      color: var(--ivory-100);
+      padding: 1.25rem 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .quiz-progress-bar-wrap {
+      width: 100%;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .quiz-progress-fill {
+      height: 100%;
+      width: 10%;
+      background: var(--gold-400);
+      transition: width 0.35s ease;
+    }
+
+    .quiz-body {
+      padding: 2rem 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .quiz-body {
+        padding: 2.75rem;
+      }
+    }
+
+    .quiz-question-text {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+      color: var(--navy-800);
+      line-height: 1.38;
+      margin-bottom: 1.5rem;
+    }
+
+    .quiz-options-grid {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .quiz-option {
+      width: 100%;
+      text-align: left;
+      padding: 1rem 1.25rem;
+      border-radius: var(--radius-md);
+      background: var(--white);
+      border: 1.5px solid var(--gray-200);
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--navy-800);
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      transition: all 0.2s ease;
+    }
+
+    .quiz-option:hover:not(:disabled) {
+      border-color: var(--navy-800);
+      background: var(--ivory-200);
+    }
+
+    .quiz-option:disabled {
+      cursor: default;
+    }
+
+    .quiz-option.correct {
+      background: rgba(22, 101, 52, 0.12);
+      border-color: #15803D;
+      color: #14532D;
+      font-weight: 700;
+    }
+
+    .quiz-option.wrong {
+      background: var(--red-soft);
+      border-color: var(--red-600);
+      color: var(--red-700);
+    }
+
+    .opt-letter {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--ivory-200);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+
+    .quiz-explanation-box {
+      margin-top: 1.4rem;
+      padding: 1.25rem 1.4rem;
+      border-radius: var(--radius-md);
+      background: var(--white);
+      border-left: 4px solid var(--gold-500);
+      font-size: 0.93rem;
+      display: none;
+    }
+
+    .quiz-explanation-box.show {
+      display: block;
+    }
+
+    .quiz-footer-bar {
+      margin-top: 1.75rem;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .quiz-result-screen {
+      text-align: center;
+    }
+
+    .score-ring {
+      width: 132px;
+      height: 132px;
+      border-radius: 50%;
+      margin: 0 auto 1.25rem;
+      background: var(--navy-800);
+      border: 4px solid var(--gold-400);
+      color: var(--ivory-100);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .score-ring strong {
+      font-family: var(--font-display);
+      font-size: 2.35rem;
+      color: var(--gold-400);
+      line-height: 1;
+    }
+
+    .review-list {
+      margin-top: 2rem;
+      text-align: left;
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .review-item {
+      background: var(--white);
+      padding: 1.15rem 1.35rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--gray-200);
+      font-size: 0.9rem;
+    }
+
+    /* ==========================================================================
+       12. SECTION 8: REFLECTION MANIFESTO
+       ========================================================================== */
+    .reflection-section {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(184, 41, 47, 0.25), transparent 50%),
+        var(--navy-900);
+      color: var(--ivory-100);
+      text-align: center;
+    }
+
+    .reflection-quote {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.4vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.15;
+      max-width: 860px;
+      margin: 0 auto;
+      color: var(--ivory-100);
+    }
+
+    .reflection-quote span {
+      color: var(--gold-400);
+      font-style: italic;
+    }
+
+    .pledge-grid {
+      margin: 2.5rem auto 0;
+      max-width: 820px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .pledge-btn {
+      padding: 1rem 1.15rem;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: var(--ivory-100);
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.25s ease;
+    }
+
+    .pledge-btn:hover, .pledge-btn.committed {
+      background: var(--gold-500);
+      color: var(--navy-900);
+      border-color: var(--gold-400);
+    }
+
+    .pledge-status {
+      margin-top: 1.25rem;
+      font-size: 0.92rem;
+      color: var(--gold-400);
+      min-height: 1.5rem;
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       13. SECTION 9: ACADEMIC IDENTITY, PROJECT INFO, TEAM & REFERENCES
+       ========================================================================== */
+    .academic-section {
+      background: var(--ivory-200);
+      border-top: 1px solid var(--gray-200);
+    }
+
+    .academic-grid {
+      margin-top: 2.5rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+
+    @media (min-width: 960px) {
+      .academic-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .academic-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      border: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .academic-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: var(--navy-800);
+      margin-bottom: 1rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      font-size: 0.92rem;
+    }
+
+    .info-table td {
+      padding: 0.62rem 0.4rem;
+      border-bottom: 1px solid var(--ivory-200);
+      vertical-align: top;
+    }
+
+    .info-table td:first-child {
+      font-weight: 700;
+      color: var(--navy-800);
+      width: 42%;
+    }
+
+    .placeholder-tag {
+      display: inline-block;
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      background: var(--gold-soft);
+      border: 1px dashed var(--gold-500);
+      color: var(--navy-800);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .team-cards {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .team-member {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.15rem;
+      border-radius: var(--radius-md);
+      background: var(--ivory-100);
+      border: 1px solid var(--gray-200);
+    }
+
+    .member-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--navy-800);
+      color: var(--gold-400);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.15rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      border: 1.5px solid var(--gold-500);
+    }
+
+    .references-box {
+      margin-top: 1.75rem;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      border: 1px solid var(--gray-200);
+    }
+
+    .references-list {
+      margin-top: 0.85rem;
+      padding-left: 1.25rem;
+      display: grid;
+      gap: 0.55rem;
+      font-size: 0.92rem;
+      color: var(--gray-700);
+    }
+
+    .site-footer {
+      background: var(--navy-900);
+      color: rgba(250, 247, 242, 0.72);
+      padding: 2.25rem 0;
+      font-size: 0.86rem;
+      border-top: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--red-600);
+      color: var(--white);
+      border: 2px solid var(--gold-400);
+      box-shadow: var(--shadow-md);
+      display: grid;
+      place-items: center;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: all var(--transition-base);
+      z-index: 950;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .back-to-top:hover {
+      background: var(--navy-800);
+    }
+
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-on-scroll.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Reading & Scroll Progress Indicator -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-logo" aria-label="Beranda Pancasila Digital Experience">
+        <span class="brand-badge">P</span>
+        <span>PANCASILA <span style="color: var(--red-600);">//</span> ID</span>
+      </a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links" id="desktop-nav">
+          <li><a href="#introduction" class="nav-link" data-section="introduction">Pengantar</a></li>
+          <li><a href="#history" class="nav-link" data-section="history">Sejarah</a></li>
+          <li><a href="#five-sila" class="nav-link" data-section="five-sila">5 Sila</a></li>
+          <li><a href="#garuda-explorer" class="nav-link" data-section="garuda-explorer">Garuda</a></li>
+          <li><a href="#pancasila-action" class="nav-link" data-section="pancasila-action">Aksi Nyata</a></li>
+          <li><a href="#knowledge-quiz" class="nav-link" data-section="knowledge-quiz">Kuis</a></li>
+          <li><a href="#academic-info" class="nav-link" data-section="academic-info">Tim &amp; Info</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="reading-pill" title="Progres eksplorasi materi Anda">
+          <span class="reading-dot"></span>
+          <span id="exploration-counter">0% Dieksplorasi</span>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <ul class="mobile-drawer-list">
+        <li><a href="#introduction" data-section="introduction">1. Memahami Pancasila</a></li>
+        <li><a href="#history" data-section="history">2. Sejarah Lahirnya Pancasila</a></li>
+        <li><a href="#five-sila" data-section="five-sila">3. Eksplorasi 5 Sila</a></li>
+        <li><a href="#garuda-explorer" data-section="garuda-explorer">4. Garuda Symbol Explorer</a></li>
+        <li><a href="#pancasila-action" data-section="pancasila-action">5. Pancasila in Action</a></li>
+        <li><a href="#knowledge-quiz" data-section="knowledge-quiz">6. Knowledge Challenge (Kuis)</a></li>
+        <li><a href="#academic-info" data-section="academic-info">7. Identitas Akademik &amp; Tim</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         1. HERO SECTION — INTRODUCING PANCASILA
+         ====================================================================== -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow stagger-in stagger-1">
+            UAS DIGITAL EXPERIENCE • POLITEKNIK NEGERI MEDAN
+          </div>
+          <h1 class="hero-title stagger-in stagger-2">
+            PANCASILA — <span class="accent-red">The Soul</span> of Indonesia
+          </h1>
+          <p class="hero-question stagger-in stagger-3">
+            Masihkah Pancasila Hidup di Tengah Generasi Muda?
+          </p>
+          <p class="hero-desc stagger-in stagger-4">
+            Lebih dari sekadar hafalan upacara bendera—Pancasila adalah kompas moral, titik temu keberagaman, dan fondasi bernegara yang relevan menjawab tantangan era digital generasi muda Indonesia.
+          </p>
+
+          <div class="hero-cta-group stagger-in stagger-5">
+            <a href="#introduction" class="btn btn-primary">
+              <span>Mulai Eksplorasi</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#history" class="btn btn-secondary">
+              <span>Pelajari Sejarah</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics stagger-in stagger-5">
+            <div class="metric-item">
+              <strong>1 Juni 1945</strong>
+              <span>Hari Lahir Pancasila</span>
+            </div>
+            <div class="metric-item">
+              <strong>5 Prinsip</strong>
+              <span>Kesatuan Filosofis</span>
+            </div>
+            <div class="metric-item">
+              <strong>18 Agt 1945</strong>
+              <span>Pengesahan Konstitusi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual stagger-in stagger-3">
+          <div class="garuda-medallion" aria-label="Lambang Negara Garuda Pancasila">
+            <img
+              src="garuda-pancasila.png"
+              onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/9/90/National_emblem_of_Indonesia_Garuda_Pancasila.svg';"
+              alt="Lambang Negara Resmi Garuda Pancasila"
+            />
+            <div class="medallion-caption">Lambang Negara Republik Indonesia</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. INTRODUCTION — MEMAHAMI PANCASILA & INTERACTIVE AV PLAYER
+         ====================================================================== -->
+    <section class="intro-section" id="introduction">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <span class="eyebrow">01 • Fondasi Konseptual</span>
+          <h2 class="section-title">Memahami Hakikat Pancasila</h2>
+          <p class="section-subtitle">
+            Pancasila bukan sekadar doktrin statis, melainkan kesepakatan luhur (<em>modus vivendi</em>) yang menyatukan ratusan suku, bahasa, dan keyakinan dalam satu rumah kebangsaan.
+          </p>
+        </div>
+
+        <!-- Asymmetric Editorial Bento Grid -->
+        <div class="intro-bento reveal-on-scroll">
+          <article class="bento-box bento-etymology">
+            <span class="bento-tag">Pengertian &amp; Etimologi</span>
+            <h3>Lima Prinsip Dasar Kehidupan</h3>
+            <p>
+              Secara etimologis berasal dari bahasa Sanskerta: <strong><em>Panca</em></strong> berarti lima, dan <strong><em>Sila</em></strong> berarti prinsip, asas, atau batu sendi. Secara konstitusional, rumusan resmi Pancasila tercantum dalam <strong>Pembukaan UUD 1945 alinea keempat</strong>.
+            </p>
+          </article>
+
+          <article class="bento-box bento-grundnorm">
+            <span class="bento-tag">Kedudukan Konstitusional</span>
+            <h3>Dasar Negara (Grundnorm)</h3>
+            <p>
+              Pancasila adalah sumber dari segala sumber hukum negara di Indonesia (UU No. 12 Tahun 2011). Seluruh undang-undang, kebijakan publik, hingga tata kelola pemerintahan wajib selaras dengan nilai Pancasila.
+            </p>
+          </article>
+
+          <article class="bento-box bento-ideology">
+            <span class="bento-tag">Ideologi Terbuka</span>
+            <h3>Fungsi sebagai Ideologi Negara</h3>
+            <p>
+              Sebagai ideologi terbuka, Pancasila mampu berdialog dengan perkembangan zaman, teknologi, dan ilmu pengetahuan tanpa kehilangan nilai dasarnya melalui tiga dimensi:
+            </p>
+            <ul class="bento-list">
+              <li><strong>Idealitas:</strong> Cita-cita luhur keadilan dan kemanusiaan.</li>
+              <li><strong>Normatif:</strong> Dijabarkan dalam norma konstitusi UUD 1945.</li>
+              <li><strong>Realitas:</strong> Hidup dan dipraktikkan dalam keseharian warga.</li>
+            </ul>
+          </article>
+
+          <article class="bento-box bento-society">
+            <span class="bento-tag">Peran Sosial &amp; Budaya</span>
+            <h3>Perekat Kemajemukan &amp; Kompas Etika</h3>
+            <p>
+              Di tengah arus disrupsi digital dan polarisasi informasi, Pancasila berperan sebagai <strong>meja statis</strong> (pemersatu bangsa) sekaligus <strong>bintang penuntun</strong> (<em>leitstar</em>) agar generasi muda tetap menjunjung adab, empati, dan keadilan sosial.
+            </p>
+          </article>
+        </div>
+
+        <!-- 100% Working Interactive Animated Documentary Player -->
+        <div class="video-showcase reveal-on-scroll" aria-label="Media Pembelajaran Audio-Visual Pancasila">
+          <div class="video-header">
+            <div>
+              <span class="eyebrow" style="color: var(--gold-400);">Media Pembelajaran Audio-Visual</span>
+              <h3 style="font-family: var(--font-display); font-size: 1.55rem;">Dokumenter Interaktif: Jejak &amp; Jiwa Pancasila</h3>
+            </div>
+            <span style="font-size: 0.82rem; color: rgba(250,247,242,0.75);">HTML5 Canvas • Web Audio + Narasi Suara</span>
+          </div>
+
+          <div class="av-stage-container" id="av-stage-box">
+            <!-- Poster Overlay before playback starts -->
+            <div class="video-poster-overlay" id="video-poster">
+              <button type="button" class="play-trigger-btn" id="start-video-btn" aria-label="Putar Dokumenter Interaktif Pancasila">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6,4 20,12 6,20" />
+                </svg>
+              </button>
+              <h4 style="font-family: var(--font-display); font-size: 1.35rem; max-width: 520px;">
+                Putar Dokumenter Interaktif: Dari Sidang BPUPKI ke Era Digital
+              </h4>
+              <p style="font-size: 0.88rem; opacity: 0.88; margin-top: 0.4rem;">
+                Klik tombol putar untuk menjalankan animasi 3 babak beserta musik latar &amp; narasi suara
+              </p>
+            </div>
+
+            <!-- Real-time Retina HTML5 Canvas -->
+            <canvas id="pancasilaCanvas"></canvas>
+
+            <!-- Live Subtitle Banner -->
+            <div class="av-subtitle-overlay" aria-live="polite">
+              <p id="av-subtitle-text">Siap diputar: Klik tombol Putar untuk memulai presentasi audio-visual 45 detik.</p>
+            </div>
+          </div>
+
+          <!-- Interactive Player Control Bar -->
+          <div class="av-controls-bar" role="group" aria-label="Kontrol Pemutar Dokumenter">
+            <button type="button" class="av-ctrl-btn" id="btnPlayPause">
+              <span id="playPauseIcon">▶</span>
+              <span id="playPauseLabel">Putar</span>
+            </button>
+            <button type="button" class="av-ctrl-btn secondary" id="btnRestart" title="Ulangi dari awal">
+              ↻ Ulangi
+            </button>
+            <button type="button" class="av-ctrl-btn secondary" id="btnMute" title="Aktifkan atau bisukan suara">
+              🔊 Suara: Aktif
+            </button>
+
+            <div class="av-progress-wrap">
+              <div class="av-progress-track" id="progressTrack" role="slider" aria-label="Garis waktu dokumenter" aria-valuemin="0" aria-valuemax="45" aria-valuenow="0" tabindex="0">
+                <div class="av-progress-fill" id="progressFill"></div>
+              </div>
+              <span class="av-time-label" id="avTimeLabel">00:00 / 00:45</span>
+            </div>
+          </div>
+
+          <!-- 3 Interactive Documentary Chapters -->
+          <div class="storyboard-chapters" role="group" aria-label="Pilih Babak Dokumenter">
+            <button type="button" class="chapter-chip active" data-chapter="0">
+              <small>00:00 – 00:15 • Babak 01</small>
+              <strong>Akar Sejarah &amp; Sidang BPUPKI</strong>
+            </button>
+            <button type="button" class="chapter-chip" data-chapter="1">
+              <small>00:15 – 00:30 • Babak 02</small>
+              <strong>Lima Sila sebagai Sistem Nilai</strong>
+            </button>
+            <button type="button" class="chapter-chip" data-chapter="2">
+              <small>00:30 – 00:45 • Babak 03</small>
+              <strong>Pancasila di Era Digital Gen Z</strong>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. HISTORICAL JOURNEY — SEJARAH LAHIRNYA PANCASILA
+         ====================================================================== -->
+    <section class="history-section" id="history">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <span class="eyebrow">02 • Jejak Historis</span>
+          <h2 class="section-title">Sejarah Lahirnya Pancasila</h2>
+          <p class="section-subtitle">
+            Telusuri rangkaian peristiwa krusial tahun 1945 ketika para pendiri bangsa merumuskan dasar negara melalui musyawarah yang penuh kearifan.
+          </p>
+        </div>
+
+        <div class="timeline-track reveal-on-scroll" role="tablist" aria-label="Linimasa Sejarah Pancasila">
+          <button type="button" class="timeline-node active" role="tab" aria-selected="true" data-index="0">
+            <span class="node-date">29 MEI 1945</span>
+            <span class="node-label">Gagasan Dasar Negara dalam Sidang BPUPKI</span>
+          </button>
+          <button type="button" class="timeline-node" role="tab" aria-selected="false" data-index="1">
+            <span class="node-date">1 JUNI 1945</span>
+            <span class="node-label">Pidato Soekarno mengenai Pancasila</span>
+          </button>
+          <button type="button" class="timeline-node" role="tab" aria-selected="false" data-index="2">
+            <span class="node-date">22 JUNI 1945</span>
+            <span class="node-label">Perumusan Piagam Jakarta</span>
+          </button>
+          <button type="button" class="timeline-node" role="tab" aria-selected="false" data-index="3">
+            <span class="node-date">18 AGUSTUS 1945</span>
+            <span class="node-label">Pengesahan UUD 1945 &amp; Pancasila</span>
+          </button>
+        </div>
+
+        <div class="timeline-stage reveal-on-scroll" id="timeline-stage" aria-live="polite">
+          <div class="timeline-art-panel" id="timeline-art"></div>
+          <div class="timeline-content-panel">
+            <span class="bento-tag" style="background: var(--red-soft); color: var(--red-600);" id="hist-date-badge">29 Mei 1945</span>
+            <h3 id="hist-title" style="font-family: var(--font-display); font-size: clamp(1.45rem, 2.5vw, 1.95rem); margin-bottom: 1rem;">
+              Gagasan Dasar Negara dalam Sidang Pertama BPUPKI
+            </h3>
+            <p id="hist-desc" style="color: var(--gray-700); font-size: 1rem; line-height: 1.75;"></p>
+
+            <div style="margin-top: 1.5rem;">
+              <strong style="font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--navy-800);">
+                Tokoh Kunci yang Berkaitan:
+              </strong>
+              <div class="figures-chips" id="hist-figures"></div>
+            </div>
+
+            <div class="timeline-controls">
+              <button type="button" class="btn btn-secondary" id="prev-history-btn" style="padding: 0.65rem 1.15rem; font-size: 0.88rem;">
+                &larr; Sebelumnya
+              </button>
+              <span id="history-step-label" style="font-size: 0.85rem; font-weight: 700; color: var(--gray-500);">
+                Peristiwa 1 dari 4
+              </span>
+              <button type="button" class="btn btn-primary" id="next-history-btn" style="padding: 0.65rem 1.15rem; font-size: 0.88rem;">
+                Berikutnya &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. FIVE PRINCIPLES — EXPLORING THE FIVE SILA (DISTINCT COMPOSITIONS)
+         ====================================================================== -->
+    <section class="sila-section" id="five-sila">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <span class="eyebrow">03 • Inti Filosofi Bangsa</span>
+          <h2 class="section-title">Eksplorasi Kelima Sila Pancasila</h2>
+          <p class="section-subtitle">
+            Setiap sila memiliki simbol, makna filosofis, serta relevansi nyata bagi generasi muda. Pilih tiap sila untuk menjelajahi komposisi visual dan nilainya secara mendalam.
+          </p>
+        </div>
+
+        <div class="sila-nav-bar reveal-on-scroll" role="tablist" aria-label="Pilih Sila Pancasila">
+          <button type="button" class="sila-tab-btn active" role="tab" aria-selected="true" data-sila="0">
+            <span class="sila-num-badge">1</span>
+            <span>Ketuhanan</span>
+          </button>
+          <button type="button" class="sila-tab-btn" role="tab" aria-selected="false" data-sila="1">
+            <span class="sila-num-badge">2</span>
+            <span>Kemanusiaan</span>
+          </button>
+          <button type="button" class="sila-tab-btn" role="tab" aria-selected="false" data-sila="2">
+            <span class="sila-num-badge">3</span>
+            <span>Persatuan</span>
+          </button>
+          <button type="button" class="sila-tab-btn" role="tab" aria-selected="false" data-sila="3">
+            <span class="sila-num-badge">4</span>
+            <span>Kerakyatan</span>
+          </button>
+          <button type="button" class="sila-tab-btn" role="tab" aria-selected="false" data-sila="4">
+            <span class="sila-num-badge">5</span>
+            <span>Keadilan Sosial</span>
+          </button>
+        </div>
+
+        <div class="sila-stage-wrapper reveal-on-scroll" id="sila-stage" aria-live="polite"></div>
+
+        <div class="sila-footer-nav">
+          <button type="button" class="btn btn-secondary" id="prev-sila-btn" style="padding: 0.7rem 1.2rem; font-size: 0.88rem;">
+            &larr; Sila Sebelumnya
+          </button>
+          <span id="sila-indicator-text" style="font-size: 0.86rem; font-weight: 700; color: var(--gray-500);">
+            Sila ke-1 dari 5
+          </span>
+          <button type="button" class="btn btn-primary" id="next-sila-btn" style="padding: 0.7rem 1.2rem; font-size: 0.88rem;">
+            Sila Berikutnya &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. GARUDA EXPLORER — INTERACTIVE SYMBOL HOTSPOTS
+         ====================================================================== -->
+    <section class="garuda-section" id="garuda-explorer">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <span class="eyebrow" style="color: var(--gold-400);">04 • Anatomi Lambang Negara</span>
+          <h2 class="section-title">Garuda Pancasila Symbol Explorer</h2>
+          <p class="section-subtitle">
+            Klik atau ketuk titik penanda (hotspot) pada ilustrasi Garuda Pancasila untuk mempelajari makna di balik perisai, kelima lambang sila, serta semboyan Bhinneka Tunggal Ika.
+          </p>
+        </div>
+
+        <div class="garuda-explorer-grid reveal-on-scroll">
+          <div class="garuda-canvas-box">
+            <img
+              class="garuda-explorer-img"
+              src="garuda-pancasila.png"
+              onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/9/90/National_emblem_of_Indonesia_Garuda_Pancasila.svg';"
+              alt="Diagram Interaktif Lambang Negara Garuda Pancasila"
+            />
+
+            <!-- Aligned Interactive Hotspots matching Official Garuda Pancasila Proportions -->
+            <button type="button" class="hotspot-pin active" style="top: 49%; left: 50%;" data-hotspot="0" aria-label="Hotspot 1: Bintang">1</button>
+            <button type="button" class="hotspot-pin" style="top: 60%; left: 59%;" data-hotspot="1" aria-label="Hotspot 2: Rantai">2</button>
+            <button type="button" class="hotspot-pin" style="top: 41%; left: 59%;" data-hotspot="2" aria-label="Hotspot 3: Pohon Beringin">3</button>
+            <button type="button" class="hotspot-pin" style="top: 41%; left: 41%;" data-hotspot="3" aria-label="Hotspot 4: Kepala Banteng">4</button>
+            <button type="button" class="hotspot-pin" style="top: 60%; left: 41%;" data-hotspot="4" aria-label="Hotspot 5: Padi dan Kapas">5</button>
+            <button type="button" class="hotspot-pin" style="top: 34%; left: 50%;" data-hotspot="5" aria-label="Hotspot 6: Perisai dan Garis Khatulistiwa">6</button>
+            <button type="button" class="hotspot-pin" style="top: 84%; left: 50%;" data-hotspot="6" aria-label="Hotspot 7: Pita Bhinneka Tunggal Ika">7</button>
+          </div>
+
+          <div class="garuda-inspector" aria-live="polite">
+            <div class="hotspot-pill-list" role="tablist" aria-label="Daftar Simbol Garuda">
+              <button type="button" class="hotspot-pill active" data-hotspot="0">1. Bintang</button>
+              <button type="button" class="hotspot-pill" data-hotspot="1">2. Rantai</button>
+              <button type="button" class="hotspot-pill" data-hotspot="2">3. Pohon Beringin</button>
+              <button type="button" class="hotspot-pill" data-hotspot="3">4. Kepala Banteng</button>
+              <button type="button" class="hotspot-pill" data-hotspot="4">5. Padi &amp; Kapas</button>
+              <button type="button" class="hotspot-pill" data-hotspot="5">6. Perisai</button>
+              <button type="button" class="hotspot-pill" data-hotspot="6">7. Pita Semboyan</button>
+            </div>
+
+            <span class="bento-tag" style="background: rgba(212,175,55,0.2); color: var(--gold-400);" id="hs-category">
+              Simbol Sila Pertama • Tengah Perisai
+            </span>
+            <h3 id="hs-title" style="font-family: var(--font-display); font-size: 1.75rem; color: var(--ivory-100); margin-bottom: 0.75rem;">
+              Bintang Tunggal Bersudut Lima
+            </h3>
+            <p id="hs-desc" style="color: rgba(250, 247, 242, 0.86); font-size: 0.98rem; line-height: 1.7;">
+              Bintang emas bersudut lima di tengah perisai berlatar hitam melambangkan cahaya kerohanian yang dipancarkan oleh Tuhan Yang Maha Esa kepada seluruh umat manusia. Latar hitam menggambarkan warna alam atau warna asli yang menunjukkan bahwa Tuhan adalah sumber dari segala sesuatu.
+            </p>
+
+            <div class="inspector-meta">
+              <div>
+                <span>Letak Heraldik</span>
+                <strong id="hs-location">Tengah Perisai (Lataran Hitam)</strong>
+              </div>
+              <div>
+                <span>Nilai Filosofis</span>
+                <strong id="hs-value">Keimanan &amp; Toleransi</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. PANCASILA IN ACTION — SCENARIO-BASED LEARNING
+         ====================================================================== -->
+    <section class="action-section" id="pancasila-action">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <span class="eyebrow">05 • Simulasi Keputusan</span>
+          <h2 class="section-title">Pancasila in Action: Implementasi Nyata</h2>
+          <p class="section-subtitle">
+            Pilih lingkungan kehidupan di bawah ini, hadapi studi kasus sehari-hari, dan uji bagaimana nilai Pancasila memandu pengambilan keputusan yang bijak.
+          </p>
+        </div>
+
+        <div class="category-tabs reveal-on-scroll" role="tablist" aria-label="Kategori Lingkungan Kehidupan">
+          <button type="button" class="cat-btn active" role="tab" aria-selected="true" data-cat="0">Lingkungan Sekolah &amp; Kampus</button>
+          <button type="button" class="cat-btn" role="tab" aria-selected="false" data-cat="1">Kehidupan Digital &amp; Media Sosial</button>
+          <button type="button" class="cat-btn" role="tab" aria-selected="false" data-cat="2">Lingkungan Keluarga</button>
+          <button type="button" class="cat-btn" role="tab" aria-selected="false" data-cat="3">Lingkungan Masyarakat</button>
+          <button type="button" class="cat-btn" role="tab" aria-selected="false" data-cat="4">Kehidupan Berbangsa &amp; Bernegara</button>
+        </div>
+
+        <div class="scenario-card reveal-on-scroll" id="scenario-container" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. KNOWLEDGE CHALLENGE — 10-QUESTION INTERACTIVE QUIZ
+         ====================================================================== -->
+    <section class="quiz-section" id="knowledge-quiz">
+      <div class="container">
+        <div class="reveal-on-scroll" style="text-align: center; max-width: 720px; margin: 0 auto;">
+          <span class="eyebrow" style="justify-content: center;">06 • Evaluasi Pemahaman</span>
+          <h2 class="section-title">Knowledge Challenge: Kuis Interaktif</h2>
+          <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">
+            Uji pemahaman Anda mengenai sejarah, makna lambang, dan pengamalan Pancasila melalui 10 pertanyaan interaktif lengkap dengan pembahasan.
+          </p>
+        </div>
+
+        <div class="quiz-shell reveal-on-scroll" id="quiz-shell">
+          <div class="quiz-topbar">
+            <span id="quiz-progress-text" style="font-weight: 700; font-size: 0.9rem;">Pertanyaan 1 dari 10</span>
+            <span id="quiz-score-badge" style="background: rgba(212,175,55,0.2); color: var(--gold-400); padding: 0.3rem 0.75rem; border-radius: 999px; font-size: 0.82rem; font-weight: 700;">
+              Skor Sementara: 0
+            </span>
+          </div>
+          <div class="quiz-progress-bar-wrap">
+            <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+          </div>
+
+          <div class="quiz-body" id="quiz-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. REFLECTION — REFLEKSI NILAI PANCASILA
+         ====================================================================== -->
+    <section class="reflection-section" id="reflection">
+      <div class="container reveal-on-scroll">
+        <span class="eyebrow" style="color: var(--gold-400); justify-content: center;">07 • Refleksi Kebangsaan</span>
+        <h2 class="reflection-quote">
+          “Not Just to Be Memorized,<br />
+          <span>But to Be Implemented.”</span>
+        </h2>
+        <p style="max-width: 680px; margin: 1.5rem auto 0; color: rgba(250, 247, 242, 0.85); font-size: 1.05rem;">
+          Jawaban atas pertanyaan <em>“Masihkah Pancasila hidup di tengah generasi muda?”</em> tidak terletak pada seberapa fasih kita melafalkannya, melainkan pada sikap kita saat berdiskusi, bermedia sosial, dan peduli terhadap sesama hari ini.
+        </p>
+
+        <div style="margin-top: 2.25rem;">
+          <p style="font-size: 0.84rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-400); font-weight: 700;">
+            Pilih Komitmen Aksi Nyata Anda Hari Ini:
+          </p>
+          <div class="pledge-grid" id="pledge-grid">
+            <button type="button" class="pledge-btn" data-pledge="Saring sebelum sharing &amp; tolak ujaran kebencian di media sosial">
+              Saring Sebelum Sharing di Medsos
+            </button>
+            <button type="button" class="pledge-btn" data-pledge="Menghargai perbedaan pendapat saat diskusi kampus &amp; organisasi">
+              Menghargai Beda Pendapat di Kampus
+            </button>
+            <button type="button" class="pledge-btn" data-pledge="Menjaga toleransi lintas keyakinan dan suku dalam pergaulan">
+              Merawat Toleransi Lintas Identitas
+            </button>
+          </div>
+          <p class="pledge-status" id="pledge-status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. ACADEMIC IDENTITY, PROJECT INFO, TEAM & REFERENCES
+         ====================================================================== -->
+    <section class="academic-section" id="academic-info">
+      <div class="container">
+        <div class="reveal-on-scroll">
+          <span class="eyebrow">08 • Dokumentasi Akademik</span>
+          <h2 class="section-title">About the Project &amp; Academic Identity</h2>
+          <p class="section-subtitle">
+            Dokumentasi resmi Ujian Akhir Semester (UAS) sebagai wujud kontribusi mahasiswa dalam menghadirkan media edukasi digital kebangsaan yang modern dan interaktif.
+          </p>
+        </div>
+
+        <div class="academic-grid reveal-on-scroll">
+          <div class="academic-card">
+            <h3>Project Information</h3>
+            <p style="font-size: 0.94rem; color: var(--gray-700);">
+              <strong>“Masihkah Pancasila Hidup di Tengah Generasi Muda?”</strong> adalah media edukasi digital interaktif yang dirancang untuk mengajak mahasiswa dan generasi muda memahami, mengevaluasi, serta menerapkan nilai-nilai Pancasila dalam kehidupan sehari-hari secara kontekstual.
+            </p>
+
+            <table class="info-table" aria-label="Tabel Informasi Proyek Akademik">
+              <tbody>
+                <tr>
+                  <td>Judul Website</td>
+                  <td><strong>Masihkah Pancasila Hidup di Tengah Generasi Muda?</strong></td>
+                </tr>
+                <tr>
+                  <td>Jenis Proyek</td>
+                  <td>Ujian Akhir Semester (UAS)</td>
+                </tr>
+                <tr>
+                  <td>Kampus</td>
+                  <td>Politeknik Negeri Medan</td>
+                </tr>
+                <tr>
+                  <td>Jurusan</td>
+                  <td>Teknik Komputer dan Informatika</td>
+                </tr>
+                <tr>
+                  <td>Program Studi</td>
+                  <td>Teknologi Rekayasa Perangkat Lunak</td>
+                </tr>
+                <tr>
+                  <td>Kelas</td>
+                  <td>TRPL 1B</td>
+                </tr>
+                <tr>
+                  <td>Mata Kuliah</td>
+                  <td><strong>Pendidikan Pancasila</strong></td>
+                </tr>
+                <tr>
+                  <td>Dosen Pengampu</td>
+                  <td><strong>Yessi Kurnia Arjani Manik, S.H., M.H.</strong></td>
+                </tr>
+                <tr>
+                  <td>Semester / Tahun Akademik</td>
+                  <td><span class="placeholder-tag">[Placeholder: Semester / Tahun Akademik]</span></td>
+                </tr>
+                <tr>
+                  <td>Tujuan Pengembangan</td>
+                  <td>Menghadirkan pengalaman pembelajaran Pancasila berbasis <em>interactive storytelling</em>, dokumenter animasi, simulasi kasus, dan evaluasi mandiri yang responsif.</td>
+                </tr>
+                <tr>
+                  <td>Teknologi yang Digunakan</td>
+                  <td>HTML5 (Canvas &amp; SVG), CSS3, JavaScript (Vanilla ES6+, Web Audio &amp; Speech API)</td>
+                </tr>
+                <tr>
+                  <td>Versi &amp; Tahun Pembuatan</td>
+                  <td>Versi 1.3 — Tahun 2026</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="academic-card">
+            <h3>Meet the Team</h3>
+            <p style="font-size: 0.92rem; color: var(--gray-700);">
+              Tim pengembang dari Program Studi Teknologi Rekayasa Perangkat Lunak, Kelas TRPL 1B, Politeknik Negeri Medan:
+            </p>
+
+            <div class="team-cards">
+              <div class="team-member">
+                <div class="member-avatar" aria-hidden="true">RA</div>
+                <div>
+                  <strong style="display: block; font-size: 1.05rem; color: var(--navy-800);">
+                    Rizky Aldiansyah Siregar
+                  </strong>
+                  <span style="font-size: 0.86rem; color: var(--red-600); font-weight: 700;">
+                    NIM: 2605181097
+                  </span>
+                  <span style="display: block; font-size: 0.82rem; color: var(--gray-500);">
+                    Teknologi Rekayasa Perangkat Lunak • TRPL 1B
+                  </span>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-avatar" aria-hidden="true">SF</div>
+                <div>
+                  <strong style="display: block; font-size: 1.05rem; color: var(--navy-800);">
+                    Syakhin Farhan
+                  </strong>
+                  <span style="font-size: 0.86rem; color: var(--red-600); font-weight: 700;">
+                    NIM: 2605181112
+                  </span>
+                  <span style="display: block; font-size: 0.82rem; color: var(--gray-500);">
+                    Teknologi Rekayasa Perangkat Lunak • TRPL 1B
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 1.75rem; padding: 1.25rem; border-radius: var(--radius-md); background: var(--ivory-100); border-left: 4px solid var(--gold-500);">
+              <strong style="display: block; font-size: 0.85rem; color: var(--navy-800); margin-bottom: 0.3rem;">
+                Institusi Pendidikan
+              </strong>
+              <p style="font-size: 0.88rem; color: var(--gray-700);">
+                Politeknik Negeri Medan — Jurusan Teknik Komputer dan Informatika, Program Studi Teknologi Rekayasa Perangkat Lunak (TRPL 1B).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="references-box reveal-on-scroll">
+          <h3 style="font-family: var(--font-display); font-size: 1.35rem; color: var(--navy-800);">
+            Credits &amp; Referensi Materi
+          </h3>
+          <ol class="references-list">
+            <li>
+              <strong>Badan Pembinaan Ideologi Pancasila (BPIP):</strong> Materi resmi mengenai sejarah kelahiran Pancasila, nilai-nilai dasar, serta butir-butir pengamalan Pancasila dalam kehidupan bermasyarakat, berbangsa, dan bernegara (<a href="https://bpip.go.id" target="_blank" rel="noopener noreferrer" style="color: var(--red-600); text-decoration: underline;">bpip.go.id</a>).
+            </li>
+            <li>
+              <strong>Arsip Nasional Republik Indonesia (ANRI):</strong> Dokumentasi arsip sidang BPUPKI (29 Mei – 1 Juni 1945), naskah Pidato Lahirnya Pancasila 1 Juni 1945, Piagam Jakarta 22 Juni 1945, dan sidang PPKI 18 Agustus 1945 (<a href="https://anri.go.id" target="_blank" rel="noopener noreferrer" style="color: var(--red-600); text-decoration: underline;">anri.go.id</a>).
+            </li>
+            <li>
+              <strong>Sekretariat Negara Republik Indonesia &amp; Dokumen Resmi UUD 1945:</strong> Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 alinea keempat serta Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan.
+            </li>
+            <li>
+              <strong>Peraturan Pemerintah Nomor 66 Tahun 1951 &amp; UU Nomor 24 Tahun 2009:</strong> Ketentuan resmi mengenai Lambang Negara Garuda Pancasila, tata warna perisai, jumlah bulu, dan semboyan <em>Bhinneka Tunggal Ika</em>.
+            </li>
+            <li>
+              <strong>Atribusi Aset Visual, Audio &amp; Tipografi:</strong> Lambang Negara Garuda Pancasila menggunakan aset resmi lambang negara Republik Indonesia (Wikimedia Commons Public Domain / aset lokal repository), sedangkan simbol kelima sila, diagram linimasa, animasi dokumenter Canvas, dan audio sintetis Web Audio API dirancang secara orisinal. Tipografi menggunakan Google Fonts (<em>Playfair Display</em> &amp; <em>Plus Jakarta Sans</em>).
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: var(--ivory-100);">Masihkah Pancasila Hidup di Tengah Generasi Muda?</strong>
+        <span style="display: block; font-size: 0.8rem; margin-top: 0.2rem;">
+          Proyek UAS • Teknologi Rekayasa Perangkat Lunak (TRPL 1B) • Politeknik Negeri Medan
+        </span>
+      </div>
+      <div>
+        <span>© 2026 Rizky Aldiansyah Siregar &amp; Syakhin Farhan</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas halaman">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ------------------------------------------------------------------------
+         1. EDUCATIONAL DATA
+         ------------------------------------------------------------------------ */
+      const HISTORY_EVENTS = [
+        {
+          date: "29 MEI 1945",
+          title: "Gagasan Dasar Negara dalam Sidang Pertama BPUPKI",
+          desc: "Sidang pertama Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia (BPUPKI) berlangsung pada 29 Mei – 1 Juni 1945 di Gedung Chuo Sangi In (sekarang Gedung Pancasila, Jakarta). Pada hari pertama, Mr. Muhammad Yamin menyampaikan gagasan mengenai lima asas dasar negara Indonesia merdeka, yang kemudian disusul oleh pemikiran Prof. Dr. Mr. Soepomo pada 31 Mei 1945 mengenai konsep negara integralistik.",
+          figures: ["Dr. K.R.T. Radjiman Wedyodiningrat", "Mr. Muhammad Yamin", "Prof. Dr. Mr. Soepomo"],
+          eraTag: "Sidang Pertama BPUPKI • Jakarta",
+          svgArt: `
+            <svg viewBox="0 0 280 220" width="100%" aria-hidden="true">
+              <rect x="20" y="30" width="240" height="160" rx="14" fill="#162947" stroke="#D4AF37" stroke-width="1.5"/>
+              <polygon points="140,48 65,86 215,86" fill="none" stroke="#D4AF37" stroke-width="2"/>
+              <line x1="82" y1="86" x2="82" y2="148" stroke="#FAF7F2" stroke-width="4"/>
+              <line x1="120" y1="86" x2="120" y2="148" stroke="#FAF7F2" stroke-width="4"/>
+              <line x1="160" y1="86" x2="160" y2="148" stroke="#FAF7F2" stroke-width="4"/>
+              <line x1="198" y1="86" x2="198" y2="148" stroke="#FAF7F2" stroke-width="4"/>
+              <rect x="60" y="148" width="160" height="10" rx="3" fill="#D4AF37"/>
+              <text x="140" y="177" text-anchor="middle" fill="#D4AF37" font-size="11" font-weight="700" letter-spacing="1.2">GEDUNG CHUO SANGI IN • 1945</text>
+            </svg>
+          `
+        },
+        {
+          date: "1 JUNI 1945",
+          title: "Pidato Soekarno tentang Pancasila",
+          desc: "Pada hari terakhir sidang pertama BPUPKI, Ir. Soekarno menyampaikan pidato monumental tanpa teks yang merumuskan lima dasar negara: (1) Kebangsaan Indonesia, (2) Internasionalisme atau Peri Kemanusiaan, (3) Mufakat atau Demokrasi, (4) Kesejahteraan Sosial, dan (5) Ketuhanan yang Berkebudayaan. Atas saran seorang ahli bahasa, kelima prinsip tersebut dinamai 'Pancasila'. Tanggal ini diperingati sebagai Hari Lahir Pancasila.",
+          figures: ["Ir. Soekarno", "Dr. K.R.T. Radjiman Wedyodiningrat", "Anggota BPUPKI"],
+          eraTag: "Hari Lahir Pancasila • 1 Juni 1945",
+          svgArt: `
+            <svg viewBox="0 0 280 220" width="100%" aria-hidden="true">
+              <rect x="20" y="30" width="240" height="160" rx="14" fill="#162947" stroke="#D4AF37" stroke-width="1.5"/>
+              <circle cx="140" cy="95" r="38" fill="none" stroke="#D4AF37" stroke-width="2" stroke-dasharray="4 4"/>
+              <polygon points="140,68 147,86 166,86 151,97 156,115 140,104 124,115 129,97 114,86 133,86" fill="#D4AF37"/>
+              <text x="140" y="155" text-anchor="middle" fill="#FAF7F2" font-size="13" font-weight="800">“PANCA — SILA”</text>
+              <text x="140" y="175" text-anchor="middle" fill="#D4AF37" font-size="10.5" font-weight="700" letter-spacing="1.1">PIDATO 1 JUNI 1945</text>
+            </svg>
+          `
+        },
+        {
+          date: "22 JUNI 1945",
+          title: "Perumusan Piagam Jakarta (Jakarta Charter)",
+          desc: "Untuk menjembatani perbedaan pandangan antara golongan kebangsaan dan golongan Islam, dibentuklah Panitia Sembilan. Pada 22 Juni 1945, panitia ini berhasil menyepakati naskah rancangan Mukadimah Hukum Dasar yang oleh Mr. Muhammad Yamin dinamakan 'Piagam Jakarta' (Jakarta Charter), yang memuat rumusan lima sila dasar negara.",
+          figures: ["Ir. Soekarno", "Drs. Moh. Hatta", "K.H. Wahid Hasjim", "H. Agus Salim", "A.A. Maramis", "Mr. Achmad Soebardjo", "Mr. Muh. Yamin", "Abikoesno Tjokrosoejoso", "Abdul Kahar Muzakir"],
+          eraTag: "Kompromi Panitia Sembilan",
+          svgArt: `
+            <svg viewBox="0 0 280 220" width="100%" aria-hidden="true">
+              <rect x="20" y="30" width="240" height="160" rx="14" fill="#162947" stroke="#D4AF37" stroke-width="1.5"/>
+              <rect x="78" y="48" width="124" height="106" rx="8" fill="#FAF7F2" stroke="#D4AF37" stroke-width="2"/>
+              <line x1="94" y1="70" x2="186" y2="70" stroke="#B8292F" stroke-width="3"/>
+              <line x1="94" y1="86" x2="186" y2="86" stroke="#0F1E36" stroke-width="2"/>
+              <line x1="94" y1="100" x2="174" y2="100" stroke="#0F1E36" stroke-width="2"/>
+              <line x1="94" y1="114" x2="182" y2="114" stroke="#0F1E36" stroke-width="2"/>
+              <circle cx="174" cy="134" r="10" fill="#B8292F"/>
+              <text x="140" y="177" text-anchor="middle" fill="#D4AF37" font-size="11" font-weight="700" letter-spacing="1.2">PIAGAM JAKARTA • 22 JUNI 1945</text>
+            </svg>
+          `
+        },
+        {
+          date: "18 AGUSTUS 1945",
+          title: "Pengesahan UUD 1945 & Pancasila sebagai Dasar Negara",
+          desc: "Satu hari setelah Proklamasi Kemerdekaan Indonesia, Panitia Persiapan Kemerdekaan Indonesia (PPKI) menggelar sidang pada 18 Agustus 1945. Demi menjaga persatuan dan keutuhan bangsa Indonesia yang majemuk, disepakati perubahan tujuh kata pada sila pertama menjadi 'Ketuhanan Yang Maha Esa', sekaligus mengesahkan UUD 1945 beserta rumusan final Pancasila.",
+          figures: ["Ir. Soekarno", "Drs. Moh. Hatta", "Ki Bagus Hadikusumo", "K.H. Wahid Hasjim", "Mr. Kasman Singodimedjo", "Mr. Teuku Mohammad Hasan"],
+          eraTag: "Finalisasi Konstitusional • PPKI",
+          svgArt: `
+            <svg viewBox="0 0 280 220" width="100%" aria-hidden="true">
+              <rect x="20" y="30" width="240" height="160" rx="14" fill="#162947" stroke="#D4AF37" stroke-width="1.5"/>
+              <rect x="65" y="54" width="150" height="44" rx="6" fill="#B8292F"/>
+              <rect x="65" y="98" width="150" height="44" rx="6" fill="#FAF7F2"/>
+              <text x="140" y="81" text-anchor="middle" fill="#FAF7F2" font-size="12" font-weight="800" letter-spacing="1">UUD NEGARA RI 1945</text>
+              <text x="140" y="124" text-anchor="middle" fill="#0F1E36" font-size="11" font-weight="800">SAH SECARA KONSTITUSIONAL</text>
+              <text x="140" y="175" text-anchor="middle" fill="#D4AF37" font-size="11" font-weight="700" letter-spacing="1.2">SIDANG PPKI • 18 AGUSTUS 1945</text>
+            </svg>
+          `
+        }
+      ];
+
+      const SILA_DATA = [
+        {
+          number: 1,
+          layoutType: 1,
+          symbolName: "Bintang Emas Bersudut Lima",
+          bunyi: "Ketuhanan Yang Maha Esa",
+          symbolMeaning: "Bintang emas bersudut lima di atas perisai hitam melambangkan cahaya kerohanian dari Tuhan Yang Maha Esa yang menerangi segenap bangsa. Warna hitam melambangkan warna alam semesta yang menunjukkan bahwa Tuhan adalah sumber dari segala sesuatu.",
+          coreValues: [
+            "Pengakuan dan keyakinan bangsa terhadap Tuhan Yang Maha Esa.",
+            "Kebebasan memeluk agama dan menjalankan ibadah sesuai keyakinan masing-masing.",
+            "Saling menghormati antarumat beragama dan tidak memaksakan suatu keyakinan kepada orang lain."
+          ],
+          dailyExamples: [
+            "Memberi kesempatan dan ruang nyaman bagi teman yang berbeda keyakinan untuk beribadah.",
+            "Tidak menyebarkan konten yang merendahkan agama atau kepercayaan pihak lain."
+          ],
+          youthRelevance: "Di era media sosial yang rentan provokasi SARA, generasi muda berperan menjaga ruang digital tetap sejuk, inklusif, dan bebas dari ujaran kebencian berbasis agama.",
+          svg: `
+            <svg viewBox="0 0 100 100" width="76" height="76" aria-hidden="true">
+              <polygon points="50,10 61,37 90,37 67,54 76,82 50,65 24,82 33,54 10,37 39,37" fill="#F6E27A" stroke="#D4AF37" stroke-width="2"/>
+            </svg>
+          `
+        },
+        {
+          number: 2,
+          layoutType: 2,
+          symbolName: "Rantai Emas (Mata Persegi & Lingkaran)",
+          bunyi: "Kemanusiaan yang Adil dan Beradab",
+          symbolMeaning: "Rantai emas berlatar merah terdiri atas mata rantai berbentuk persegi (melambangkan laki-laki) dan lingkaran (melambangkan perempuan) yang saling berkait tanpa putus—simbol generasi penerus yang saling membantu dan menjunjung martabat manusia.",
+          coreValues: [
+            "Pengakuan persamaan derajat, hak, dan kewajiban asasi setiap manusia.",
+            "Mengembangkan sikap saling mencintai sesama manusia, tenggang rasa, dan empati.",
+            "Menjunjung tinggi nilai kebenaran, keadilan, dan peradaban."
+          ],
+          dailyExamples: [
+            "Menolak segala bentuk perundungan (bullying) maupun diskriminasi di lingkungan kampus.",
+            "Aktif membantu sesama yang terdampak bencana alam atau kesulitan ekonomi."
+          ],
+          youthRelevance: "Bagi Gen Z dan milenial, Sila ke-2 adalah benteng melawan cyberbullying, doxing, dan budaya merendahkan orang lain di kolom komentar internet.",
+          svg: `
+            <svg viewBox="0 0 100 100" width="76" height="76" aria-hidden="true">
+              <circle cx="38" cy="36" r="14" fill="none" stroke="#F6E27A" stroke-width="6"/>
+              <rect x="46" y="42" width="26" height="24" rx="4" fill="none" stroke="#F6E27A" stroke-width="6"/>
+              <circle cx="38" cy="68" r="12" fill="none" stroke="#D4AF37" stroke-width="5"/>
+            </svg>
+          `
+        },
+        {
+          number: 3,
+          layoutType: 3,
+          symbolName: "Pohon Beringin",
+          bunyi: "Persatuan Indonesia",
+          symbolMeaning: "Pohon beringin memiliki akar tunggang yang menghunjam kuat ke tanah dan sulur-sulur yang menjalar ke segala arah. Hal ini melambangkan Negara Kesatuan Republik Indonesia sebagai tempat berteduh yang kokoh bagi beragam latar belakang budaya, suku, dan bahasa.",
+          coreValues: [
+            "Menempatkan persatuan, kesatuan, dan kepentingan bangsa di atas kepentingan pribadi atau golongan.",
+            "Rela berkorban demi keutuhan Negara Kesatuan Republik Indonesia.",
+            "Bangga berbangsa dan bertanah air Indonesia dalam bingkai Bhinneka Tunggal Ika."
+          ],
+          dailyExamples: [
+            "Bekerja sama dalam tim proyek kuliah tanpa membeda-bedakan asal daerah maupun suku.",
+            "Melestarikan bahasa daerah, karya lokal, dan produk kreatif buatan anak bangsa."
+          ],
+          youthRelevance: "Generasi muda diuji oleh algoritma polarisasi dan hoaks pemecah belah; Sila ke-3 mengajak anak muda menjadi jembatan kolaborasi lintas daerah.",
+          svg: `
+            <svg viewBox="0 0 100 100" width="76" height="76" aria-hidden="true">
+              <path d="M50,16 C28,16 16,30 18,46 C14,54 22,62 34,60 L66,60 C78,62 86,54 82,46 C84,30 72,16 50,16 Z" fill="#166534"/>
+              <rect x="44" y="56" width="12" height="26" rx="2" fill="#78350F"/>
+              <path d="M36,58 Q33,72 30,80 M64,58 Q67,72 70,80" stroke="#78350F" stroke-width="2.5" fill="none"/>
+            </svg>
+          `
+        },
+        {
+          number: 4,
+          layoutType: 4,
+          symbolName: "Kepala Banteng",
+          bunyi: "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+          symbolMeaning: "Banteng merupakan hewan sosial yang gemar berkumpul dan memiliki kekuatan kolektif saat menghadapi ancaman. Filosofi ini mencerminkan pengambilan keputusan bangsa Indonesia yang dilakukan secara musyawarah untuk mencapai mufakat dengan akal sehat dan hati nurani.",
+          coreValues: [
+            "Mengutamakan musyawarah dalam mengambil keputusan untuk kepentingan bersama.",
+            "Tidak memaksakan kehendak kepada orang lain dalam forum diskusi.",
+            "Menghormati dan melaksanakan setiap hasil keputusan musyawarah dengan itikad baik."
+          ],
+          dailyExamples: [
+            "Menyelesaikan perbedaan pendapat dalam rapat organisasi mahasiswa melalui dialog terbuka.",
+            "Menggunakan hak pilih secara cerdas dan bertanggung jawab dalam pemilihan umum."
+          ],
+          youthRelevance: "Di tengah maraknya cancel culture dan debat kusir di ruang publik, Sila ke-4 melatih literasi demokrasi, berpikir kritis, dan kedewasaan berargumentasi.",
+          svg: `
+            <svg viewBox="0 0 100 100" width="76" height="76" aria-hidden="true">
+              <path d="M24,34 C16,20 26,14 34,26 L66,26 C74,14 84,20 76,34 L68,68 C64,78 36,78 32,68 Z" fill="#0B1628"/>
+              <circle cx="40" cy="46" r="3" fill="#FAF7F2"/>
+              <circle cx="60" cy="46" r="3" fill="#FAF7F2"/>
+              <path d="M42,64 Q50,69 58,64" stroke="#D4AF37" stroke-width="3" fill="none"/>
+            </svg>
+          `
+        },
+        {
+          number: 5,
+          layoutType: 5,
+          symbolName: "Padi dan Kapas",
+          bunyi: "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+          symbolMeaning: "Padi melambangkan pangan dan kapas melambangkan sandang—dua kebutuhan dasar utama manusia untuk hidup layak tanpa memandang status sosial. Simbol ini menegaskan tujuan akhir Indonesia merdeka, yakni kemakmuran yang merata dan berkeadilan.",
+          coreValues: [
+            "Mengembangkan perbuatan luhur yang mencerminkan sikap kekeluargaan dan kegotongroyongan.",
+            "Menjaga keseimbangan antara pemenuhan hak dan pelaksanaan kewajiban.",
+            "Menghargai hasil karya orang lain serta peduli terhadap kesejahteraan bersama."
+          ],
+          dailyExamples: [
+            "Menghargai hak kekayaan intelektual (tidak melakukan plagiarisme tugas maupun karya).",
+            "Berpartisipasi dalam kegiatan pengabdian masyarakat dan pemberdayaan UMKM lokal."
+          ],
+          youthRelevance: "Sila ke-5 mendorong generasi muda menciptakan inovasi teknologi dan ekonomi kreatif yang inklusif, berkelanjutan, dan mengurangi kesenjangan sosial.",
+          svg: `
+            <svg viewBox="0 0 100 100" width="76" height="76" aria-hidden="true">
+              <path d="M36,82 C26,62 28,38 42,22" stroke="#C59B27" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <ellipse cx="32" cy="40" rx="5" ry="3" transform="rotate(-30 32 40)" fill="#D4AF37"/>
+              <ellipse cx="30" cy="54" rx="5" ry="3" transform="rotate(-30 30 54)" fill="#D4AF37"/>
+              <circle cx="64" cy="36" r="10" fill="#166534"/>
+              <circle cx="64" cy="36" r="5" fill="#FFFFFF"/>
+              <circle cx="62" cy="60" r="11" fill="#166534"/>
+              <circle cx="62" cy="60" r="6" fill="#FFFFFF"/>
+            </svg>
+          `
+        }
+      ];
+
+      const GARUDA_HOTSPOTS = [
+        {
+          tag: "Simbol Sila Pertama • Tengah Perisai",
+          title: "Bintang Tunggal Bersudut Lima",
+          desc: "Bintang emas bersudut lima di tengah perisai berlatar hitam melambangkan cahaya kerohanian yang dipancarkan oleh Tuhan Yang Maha Esa kepada seluruh umat manusia. Latar hitam menggambarkan warna alam asli yang menunjukkan bahwa Tuhan adalah sumber dari segala sesuatu.",
+          location: "Tengah Perisai (Lataran Hitam)",
+          value: "Ketuhanan & Toleransi"
+        },
+        {
+          tag: "Simbol Sila Kedua • Kanan Bawah Perisai",
+          title: "Rantai Emas Berkait",
+          desc: "Terdiri atas mata rantai berbentuk persegi (laki-laki) dan lingkaran (perempuan) yang saling mengait membentuk lingkaran tanpa putus. Melambangkan hubungan antarmanusia yang saling membutuhkan, setara, dan beradab.",
+          location: "Kanan Bawah Perisai (Lataran Merah)",
+          value: "Kemanusiaan & Kesetaraan"
+        },
+        {
+          tag: "Simbol Sila Ketiga • Kanan Atas Perisai",
+          title: "Pohon Beringin yang Rindang",
+          desc: "Pohon beringin besar dengan akar tunggang yang kuat dan sulur-sulur yang menjalar melambangkan Indonesia sebagai tempat berteduh yang kokoh bagi seluruh rakyat yang majemuk suku, agama, dan budayanya.",
+          location: "Kanan Atas Perisai (Lataran Putih)",
+          value: "Persatuan Nasional"
+        },
+        {
+          tag: "Simbol Sila Keempat • Kiri Atas Perisai",
+          title: "Kepala Banteng",
+          desc: "Banteng adalah satwa sosial yang suka berkumpul dan bermusyawarah secara kolektif. Melambangkan demokrasi Pancasila yang mengutamakan musyawarah mufakat dengan hikmat kebijaksanaan.",
+          location: "Kiri Atas Perisai (Lataran Merah)",
+          value: "Demokrasi & Musyawarah"
+        },
+        {
+          tag: "Simbol Sila Kelima • Kiri Bawah Perisai",
+          title: "Padi dan Kapas",
+          desc: "Padi dan kapas merupakan simbol kebutuhan dasar setiap manusia yakni pangan dan sandang. Keduanya melambangkan cita-cita kesejahteraan dan keadilan sosial yang merata bagi seluruh rakyat Indonesia.",
+          location: "Kiri Bawah Perisai (Lataran Putih)",
+          value: "Keadilan & Kesejahteraan"
+        },
+        {
+          tag: "Tameng Pertahanan & Garis Khatulistiwa",
+          title: "Perisai & Garis Tebal Khatulistiwa",
+          desc: "Perisai melambangkan perjuangan, pertahanan, dan perlindungan diri untuk mencapai tujuan bangsa. Garis hitam tebal yang melintang di tengah perisai menggambarkan garis khatulistiwa yang melintasi wilayah Negara Kesatuan Republik Indonesia.",
+          location: "Bagian Dada Garuda",
+          value: "Kedaulatan & Geografis RI"
+        },
+        {
+          tag: "Semboyan Pemersatu Bangsa",
+          title: "Pita Putih “Bhinneka Tunggal Ika”",
+          desc: "Kedua kaki Garuda mencengkeram erat pita putih bertuliskan 'Bhinneka Tunggal Ika' (kutipan kitab Sutasoma karya Mpu Tantular) yang bermakna 'Berbeda-beda tetapi tetap satu jua'.",
+          location: "Cengkeraman Cakar Garuda",
+          value: "Harmoni dalam Keberagaman"
+        }
+      ];
+
+      const SCENARIO_DATA = [
+        {
+          category: "Lingkungan Sekolah & Kampus",
+          silaRef: "Sila ke-4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+          situation: "Saat rapat kelompok tugas besar di kampus, dua rekan tim bersikeras mempertahankan konsep desain yang berbeda hingga diskusi mulai memanas. Bagaimana sikap Anda yang mencerminkan nilai Pancasila?",
+          options: [
+            {
+              text: "Memenangkan pendapat teman yang paling dekat secara personal agar rapat cepat selesai.",
+              verdict: "warn",
+              label: "Kurang Tepat",
+              explanation: "Mengambil keputusan berdasarkan kedekatan personal mengabaikan prinsip objektivitas dan hikmat kebijaksanaan dalam musyawarah."
+            },
+            {
+              text: "Memfasilitasi keduanya memaparkan kelebihan dan risiko tiap konsep secara tenang, lalu menyepakati solusi terbaik bersama.",
+              verdict: "best",
+              label: "Sesuai Nilai Pancasila (Sila ke-4)",
+              explanation: "Tepat sekali! Musyawarah yang dilandasi akal sehat, saling menghargai, dan berorientasi pada kepentingan bersama adalah wujud nyata Sila ke-4."
+            },
+            {
+              text: "Mengabaikan pendapat keduanya dan langsung mengerjakan versi Anda sendiri tanpa persetujuan tim.",
+              verdict: "bad",
+              label: "Bertentangan dengan Nilai Pancasila",
+              explanation: "Memaksakan kehendak pribadi bertentangan dengan semangat demokrasi Pancasila yang menjunjung mufakat."
+            }
+          ]
+        },
+        {
+          category: "Kehidupan Digital & Media Sosial",
+          silaRef: "Sila ke-2 & Sila ke-3: Kemanusiaan yang Beradab & Persatuan Indonesia",
+          situation: "Anda menemukan unggahan viral di media sosial yang memprovokasi kebencian terhadap kelompok masyarakat dari daerah tertentu tanpa sumber yang jelas. Apa tindakan terbaik Anda?",
+          options: [
+            {
+              text: "Tidak ikut menyebarkan, memeriksa fakta melalui sumber kredibel, dan melaporkan konten provokatif tersebut.",
+              verdict: "best",
+              label: "Sesuai Nilai Pancasila (Sila ke-2 & ke-3)",
+              explanation: "Luar biasa! Menahan diri dari hoaks dan menjaga persatuan bangsa di ruang digital mencerminkan warga digital yang beradab dan cinta tanah air."
+            },
+            {
+              text: "Membagikannya ke grup obrolan dengan caption 'Katanya sih begini, coba cek sendiri'.",
+              verdict: "bad",
+              label: "Bertentangan dengan Nilai Pancasila",
+              explanation: "Ikut menyebarkan informasi yang belum terverifikasi memperluas potensi perpecahan dan merugikan martabat sesama warga negara."
+            },
+            {
+              text: "Membalas kolom komentar dengan kata-kata kasar untuk menyerang pembuat unggahan.",
+              verdict: "warn",
+              label: "Kurang Tepat",
+              explanation: "Meskipun berniat membela kebenaran, penggunaan bahasa kasar tetap tidak selaras dengan nilai kemanusiaan yang beradab."
+            }
+          ]
+        },
+        {
+          category: "Lingkungan Keluarga",
+          silaRef: "Sila ke-1 & Sila ke-5: Ketuhanan & Keadilan dalam Keluarga",
+          situation: "Di rumah, jadwal kegiatan akhir pekan berbenturan dengan waktu ibadah anggota keluarga serta pembagian tugas membersihkan rumah. Bagaimana sikap yang mencerminkan Pancasila?",
+          options: [
+            {
+              text: "Menyerahkan seluruh pekerjaan rumah kepada anggota keluarga yang lebih muda.",
+              verdict: "bad",
+              label: "Bertentangan dengan Nilai Pancasila",
+              explanation: "Pembagian beban yang tidak adil melanggar semangat keadilan sosial dan kekeluargaan (Sila ke-5)."
+            },
+            {
+              text: "Menghormati waktu ibadah terlebih dahulu dan membagi tugas rumah secara adil berdasarkan kesepakatan bersama.",
+              verdict: "best",
+              label: "Sesuai Nilai Pancasila (Sila ke-1 & ke-5)",
+              explanation: "Sangat tepat! Menghormati kewajiban ibadah serta bergotong royong secara adil membangun fondasi keluarga yang harmonis."
+            },
+            {
+              text: "Menunda-nunda tugas rumah hingga hari berikutnya tanpa memberi tahu anggota keluarga lain.",
+              verdict: "warn",
+              label: "Kurang Tepat",
+              explanation: "Kurangnya komunikasi dan tanggung jawab bersama dapat mengurangi rasa saling percaya di lingkungan keluarga."
+            }
+          ]
+        },
+        {
+          category: "Lingkungan Masyarakat",
+          silaRef: "Sila ke-3 & Sila ke-5: Gotong Royong & Keadilan Sosial",
+          situation: "Lingkungan tempat tinggal Anda mengadakan kerja bakti membersihkan saluran drainase menjelang musim hujan, namun bertepatan dengan waktu istirahat Anda di akhir pekan.",
+          options: [
+            {
+              text: "Turut hadir berpartisipasi aktif bersama warga sekitar sebagai wujud kepedulian terhadap keselamatan lingkungan bersama.",
+              verdict: "best",
+              label: "Sesuai Nilai Pancasila (Sila ke-3 & ke-5)",
+              explanation: "Gotong royong adalah inti sari Pancasila. Kepedulian terhadap fasilitas bersama mencegah banjir yang merugikan seluruh warga."
+            },
+            {
+              text: "Menutup pintu rumah dan menganggap kebersihan lingkungan sepenuhnya tanggung jawab petugas kebersihan.",
+              verdict: "bad",
+              label: "Bertentangan dengan Nilai Pancasila",
+              explanation: "Sikap individualistis mengabaikan tanggung jawab sosial sebagai bagian dari masyarakat."
+            },
+            {
+              text: "Hanya melihat dari jauh tanpa menawarkan bantuan maupun komunikasi dengan pengurus lingkungan.",
+              verdict: "warn",
+              label: "Kurang Tepat",
+              explanation: "Jika berhalangan hadir karena alasan mendesak, sebaiknya tetap berkomunikasi dan berkontribusi sesuai kemampuan."
+            }
+          ]
+        },
+        {
+          category: "Kehidupan Berbangsa & Bernegara",
+          silaRef: "Sila ke-5: Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+          situation: "Sebagai mahasiswa dan generasi muda, Anda melihat banyak pelaku UMKM lokal di sekitar kampus berjuang memasarkan produknya di era digital. Kontribusi nyata apa yang dapat Anda lakukan?",
+          options: [
+            {
+              text: "Meremehkan kualitas produk lokal dan hanya mau mempromosikan merek luar negeri.",
+              verdict: "bad",
+              label: "Bertentangan dengan Nilai Pancasila",
+              explanation: "Sikap tersebut tidak mendukung kemandirian ekonomi bangsa dan semangat persatuan Indonesia (Sila ke-3 & ke-5)."
+            },
+            {
+              text: "Memanfaatkan keahlian digital untuk membantu membuatkan katalog, konten promosi, atau sistem pencatatan sederhana bagi UMKM sekitar.",
+              verdict: "best",
+              label: "Sesuai Nilai Pancasila (Sila ke-5)",
+              explanation: "Hebat! Mengaplikasikan ilmu pengetahuan untuk memberdayakan ekonomi rakyat kecil adalah wujud nyata keadilan sosial."
+            },
+            {
+              text: "Berencana membantu namun tidak pernah mewujudkannya karena merasa dampaknya terlalu kecil.",
+              verdict: "warn",
+              label: "Kurang Tepat",
+              explanation: "Perubahan besar selalu dimulai dari langkah konkret yang konsisten di lingkungan terdekat."
+            }
+          ]
+        }
+      ];
+
+      const QUIZ_QUESTIONS = [
+        {
+          q: "Secara etimologis, istilah 'Pancasila' berasal dari bahasa Sanskerta yang memiliki arti...",
+          options: [
+            "Lima pedoman kehidupan",
+            "Lima prinsip atau lima batu sendi dasar",
+            "Lima pilar kemerdekaan",
+            "Lima tujuan negara"
+          ],
+          answer: 1,
+          explanation: "Dalam bahasa Sanskerta, 'Panca' berarti lima dan 'Sila' berarti prinsip, asas, atau batu sendi (dasar)."
+        },
+        {
+          q: "Rumusan resmi dan sah Pancasila sebagai dasar negara tercantum dalam...",
+          options: [
+            "Batang Tubuh UUD 1945 Pasal 1",
+            "Piagam Jakarta tanggal 22 Juni 1945",
+            "Pembukaan UUD Negara Republik Indonesia Tahun 1945 alinea keempat",
+            "Dekrit Presiden 5 Juli 1959"
+          ],
+          answer: 2,
+          explanation: "Rumusan final dan sah secara konstitusional tercantum dalam Pembukaan UUD 1945 alinea ke-4 yang disahkan PPKI pada 18 Agustus 1945."
+        },
+        {
+          q: "Tanggal 1 Juni diperingati sebagai Hari Lahir Pancasila karena pada tanggal tersebut tahun 1945...",
+          options: [
+            "PPKI mengesahkan UUD 1945",
+            "Panitia Sembilan menandatangani Piagam Jakarta",
+            "Ir. Soekarno menyampaikan pidato mengenai lima dasar negara dan mengusulkan nama Pancasila",
+            "Proklamasi Kemerdekaan Indonesia dibacakan"
+          ],
+          answer: 2,
+          explanation: "Pada 1 Juni 1945 dalam sidang pertama BPUPKI, Ir. Soekarno menyampaikan pidato tanpa teks berisi lima prinsip dasar negara dan menamainya Pancasila."
+        },
+        {
+          q: "Siapakah tokoh yang menyampaikan gagasan lima asas dasar negara pada hari pertama sidang BPUPKI (29 Mei 1945)?",
+          options: [
+            "Mr. Muhammad Yamin",
+            "Drs. Mohammad Hatta",
+            "H. Agus Salim",
+            "Mr. Achmad Soebardjo"
+          ],
+          answer: 0,
+          explanation: "Mr. Muhammad Yamin menyampaikan gagasan dasar negara pada 29 Mei 1945, diikuti Prof. Dr. Mr. Soepomo pada 31 Mei 1945, dan Ir. Soekarno pada 1 Juni 1945."
+        },
+        {
+          q: "Apa makna mata rantai berbentuk persegi dan lingkaran yang saling berkait pada lambang Sila Kedua?",
+          options: [
+            "Persatuan antara pemerintah pusat dan daerah",
+            "Hubungan setara dan saling membantu antara laki-laki (persegi) dan perempuan (lingkaran)",
+            "Keseimbangan antara hak dan kewajiban pajak",
+            "Kekuatan pertahanan darat dan laut Indonesia"
+          ],
+          answer: 1,
+          explanation: "Mata rantai persegi melambangkan laki-laki dan lingkaran melambangkan perempuan yang saling berkait tanpa putus sebagai simbol kemanusiaan yang adil dan beradab."
+        },
+        {
+          q: "Garis hitam tebal yang melintang di tengah perisai Garuda Pancasila melambangkan...",
+          options: [
+            "Batas wilayah laut teritorial",
+            "Garis khatulistiwa yang melintasi wilayah Indonesia",
+            "Pemisah antara kekuasaan eksekutif dan legislatif",
+            "Jalur perdagangan maritim Nusantara"
+          ],
+          answer: 1,
+          explanation: "Garis hitam tebal horizontal di tengah perisai melambangkan garis khatulistiwa (ekuator) yang melintasi wilayah Negara Kesatuan Republik Indonesia."
+        },
+        {
+          q: "Semboyan 'Bhinneka Tunggal Ika' pada pita yang dicengkeram Garuda Pancasila diambil dari kitab...",
+          options: [
+            "Negarakertagama karya Mpu Prapanca",
+            "Sutasoma karya Mpu Tantular",
+            "Arjunawiwaha karya Mpu Kanwa",
+            "Bharatayuddha karya Mpu Sedah"
+          ],
+          answer: 1,
+          explanation: "Frasa 'Bhinneka Tunggal Ika' berasal dari kakawin Sutasoma karangan Mpu Tantular pada masa Kerajaan Majapahit."
+        },
+        {
+          q: "Kedudukan Pancasila sebagai sumber dari segala sumber hukum negara di Indonesia ditegaskan dalam...",
+          options: [
+            "UU Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan",
+            "KUHP Buku Pertama",
+            "Peraturan Pemerintah tentang Otonomi Daerah",
+            "Undang-Undang Sistem Pendidikan Nasional"
+          ],
+          answer: 0,
+          explanation: "Pasal 2 UU No. 12 Tahun 2011 secara tegas menyatakan bahwa Pancasila merupakan sumber segala sumber hukum negara."
+        },
+        {
+          q: "Pancasila disebut sebagai ideologi terbuka karena memiliki tiga dimensi utama, yaitu...",
+          options: [
+            "Dimensi ekonomi, politik, dan militer",
+            "Dimensi idealitas, normatif, dan realitas",
+            "Dimensi sejarah, budaya, dan geografis",
+            "Dimensi lokal, nasional, dan global"
+          ],
+          answer: 1,
+          explanation: "Sebagai ideologi terbuka, Pancasila mengandung dimensi idealitas (cita-cita), normatif (dijabarkan dalam aturan konstitusi), dan realitas (hidup dalam praktik masyarakat)."
+        },
+        {
+          q: "Sikap generasi muda yang melakukan verifikasi fakta sebelum membagikan berita serta menolak ujaran kebencian di media sosial merupakan pengamalan nyata dari...",
+          options: [
+            "Sila Kedua dan Sila Ketiga",
+            "Hanya Sila Pertama saja",
+            "Hanya Sila Kelima saja",
+            "Tidak berkaitan dengan Pancasila"
+          ],
+          answer: 0,
+          explanation: "Menjaga martabat sesama manusia (Sila ke-2) dan mencegah perpecahan bangsa akibat hoaks (Sila ke-3) adalah wujud nyata pengamalan Pancasila di era digital."
+        }
+      ];
+
+      /* ------------------------------------------------------------------------
+         2. STATE & EXPLORATION PROGRESS TRACKER
+         ------------------------------------------------------------------------ */
+      const state = {
+        historyIdx: 0,
+        silaIdx: 0,
+        hotspotIdx: 0,
+        scenarioCatIdx: 0,
+        quizIdx: 0,
+        quizScore: 0,
+        quizAnswered: false,
+        quizUserAnswers: [],
+        exploredMilestones: new Set(["hero"])
+      };
+
+      function markExplored(key) {
+        if (!state.exploredMilestones.has(key)) {
+          state.exploredMilestones.add(key);
+          const totalUnits = 20;
+          const pct = Math.min(100, Math.round((state.exploredMilestones.size / totalUnits) * 100));
+          const counterEl = document.getElementById("exploration-counter");
+          if (counterEl) {
+            counterEl.textContent = `${pct}% Dieksplorasi`;
+          }
+        }
+      }
+
+      /* ------------------------------------------------------------------------
+         3. SCROLL PROGRESS, ACTIVE NAV SPY & BACK TO TOP
+         ------------------------------------------------------------------------ */
+      const scrollProgressEl = document.getElementById("scroll-progress");
+      const navbarEl = document.getElementById("navbar");
+      const backToTopBtn = document.getElementById("back-to-top");
+      const navLinks = document.querySelectorAll(".nav-link, .mobile-drawer-list a");
+      const trackedSections = document.querySelectorAll("section[id]");
+
+      function handleScroll() {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+
+        if (scrollProgressEl) scrollProgressEl.style.width = `${scrollPercent}%`;
+        if (navbarEl) navbarEl.classList.toggle("scrolled", scrollTop > 20);
+        if (backToTopBtn) backToTopBtn.classList.toggle("visible", scrollTop > 480);
+
+        let currentSectionId = "";
+        trackedSections.forEach((sec) => {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= 160 && rect.bottom >= 160) {
+            currentSectionId = sec.id;
+            markExplored(`sec-${sec.id}`);
+          }
+        });
+
+        if (currentSectionId) {
+          navLinks.forEach((link) => {
+            const isMatch = link.getAttribute("data-section") === currentSectionId;
+            link.classList.toggle("active", isMatch);
+          });
+        }
+      }
+
+      window.addEventListener("scroll", handleScroll, { passive: true });
+
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      const mobileToggleBtn = document.getElementById("mobile-menu-toggle");
+      const mobileDrawer = document.getElementById("mobile-drawer");
+
+      if (mobileToggleBtn && mobileDrawer) {
+        mobileToggleBtn.addEventListener("click", () => {
+          const isOpen = mobileDrawer.classList.toggle("open");
+          mobileToggleBtn.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        mobileDrawer.querySelectorAll("a").forEach((anchor) => {
+          anchor.addEventListener("click", () => {
+            mobileDrawer.classList.remove("open");
+            mobileToggleBtn.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      /* ------------------------------------------------------------------------
+         4. SCROLL REVEAL OBSERVER
+         ------------------------------------------------------------------------ */
+      const revealElements = document.querySelectorAll(".reveal-on-scroll");
+      if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("revealed");
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        revealElements.forEach((el) => revealObserver.observe(el));
+      } else {
+        revealElements.forEach((el) => el.classList.add("revealed"));
+      }
+
+      /* ------------------------------------------------------------------------
+         5. INTERACTIVE ANIMATED DOCUMENTARY ENGINE (CANVAS + WEB AUDIO + SPEECH)
+         ------------------------------------------------------------------------ */
+      (function initAudioVisualDocumentary() {
+        const stageBox = document.getElementById("av-stage-box");
+        const canvas = document.getElementById("pancasilaCanvas");
+        if (!canvas || !stageBox) return;
+
+        const ctx = canvas.getContext("2d");
+        const posterOverlay = document.getElementById("video-poster");
+        const startPosterBtn = document.getElementById("start-video-btn");
+        const btnPlayPause = document.getElementById("btnPlayPause");
+        const playPauseIcon = document.getElementById("playPauseIcon");
+        const playPauseLabel = document.getElementById("playPauseLabel");
+        const btnRestart = document.getElementById("btnRestart");
+        const btnMute = document.getElementById("btnMute");
+        const progressTrack = document.getElementById("progressTrack");
+        const progressFill = document.getElementById("progressFill");
+        const timeLabel = document.getElementById("avTimeLabel");
+        const subtitleText = document.getElementById("av-subtitle-text");
+        const chapterChips = document.querySelectorAll(".chapter-chip");
+
+        const TOTAL_DURATION = 45.0; // 45 seconds total (3 x 15s chapters)
+        let isPlaying = false;
+        let isMuted = false;
+        let elapsedSeconds = 0;
+        let lastTimestamp = null;
+        let activeChapterSpoken = -1;
+
+        // Web Audio API Ambient Pad Synthesizer
+        let audioCtx = null;
+        let masterGain = null;
+        let ambientInterval = null;
+
+        const CHAPTERS = [
+          {
+            start: 0,
+            end: 15,
+            badge: "BABAK 01 • 1945",
+            heading: "Akar Sejarah & Sidang BPUPKI",
+            subtitle: "Tahun 1945, para pendiri bangsa bermusyawarah di sidang BPUPKI untuk merumuskan fondasi pemersatu Nusantara: Pancasila."
+          },
+          {
+            start: 15,
+            end: 30,
+            badge: "BABAK 02 • FILOSOFI",
+            heading: "Lima Sila sebagai Satu Sistem Nilai",
+            subtitle: "Ketuhanan, Kemanusiaan, Persatuan, Kerakyatan, dan Keadilan Sosial saling menjiwai sebagai kompas moral bangsa."
+          },
+          {
+            start: 30,
+            end: 45,
+            badge: "BABAK 03 • GENERASI MUDA",
+            heading: "Pancasila di Era Digital Gen Z",
+            subtitle: "Di era digital, Pancasila hidup lewat etika bermedia sosial, kolaborasi lintas budaya, dan kepedulian sosial nyata."
+          }
+        ];
+
+        function initWebAudio() {
+          try {
+            if (!audioCtx) {
+              const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+              if (!AudioContextClass) return;
+              audioCtx = new AudioContextClass();
+              masterGain = audioCtx.createGain();
+              masterGain.gain.value = isMuted ? 0 : 0.08;
+              masterGain.connect(audioCtx.destination);
+            }
+            if (audioCtx.state === "suspended") {
+              audioCtx.resume();
+            }
+          } catch (e) {
+            // Safe fallback if browser blocks Web Audio
+          }
+        }
+
+        function playGentleChord(freqs) {
+          if (!audioCtx || !masterGain || isMuted || !isPlaying) return;
+          try {
+            const now = audioCtx.currentTime;
+            freqs.forEach((f) => {
+              const osc = audioCtx.createOscillator();
+              const noteGain = audioCtx.createGain();
+              osc.type = "sine";
+              osc.frequency.setValueAtTime(f, now);
+
+              noteGain.gain.setValueAtTime(0.0001, now);
+              noteGain.gain.exponentialRampToValueAtTime(0.25, now + 0.6);
+              noteGain.gain.exponentialRampToValueAtTime(0.0001, now + 3.4);
+
+              osc.connect(noteGain);
+              noteGain.connect(masterGain);
+              osc.start(now);
+              osc.stop(now + 3.5);
+            });
+          } catch (e) {}
+        }
+
+        function startAmbientMusic() {
+          initWebAudio();
+          stopAmbientMusic();
+          const chords = [
+            [261.63, 329.63, 392.00], // C major
+            [220.00, 261.63, 329.63], // A minor
+            [174.61, 220.00, 261.63], // F major
+            [196.00, 246.94, 293.66]  // G major
+          ];
+          let step = 0;
+          playGentleChord(chords[0]);
+          ambientInterval = setInterval(() => {
+            if (!isPlaying) return;
+            step = (step + 1) % chords.length;
+            playGentleChord(chords[step]);
+          }, 3600);
+        }
+
+        function stopAmbientMusic() {
+          if (ambientInterval) {
+            clearInterval(ambientInterval);
+            ambientInterval = null;
+          }
+        }
+
+        function speakChapterNarration(chapterIdx) {
+          if (isMuted || !("speechSynthesis" in window)) return;
+          try {
+            window.speechSynthesis.cancel();
+            const utter = new SpeechSynthesisUtterance(CHAPTERS[chapterIdx].subtitle);
+            utter.lang = "id-ID";
+            utter.rate = 0.98;
+            utter.pitch = 1.0;
+            window.speechSynthesis.speak(utter);
+          } catch (e) {}
+        }
+
+        function resizeCanvas() {
+          const rect = stageBox.getBoundingClientRect();
+          const width = Math.max(rect.width, 320);
+          const height = Math.max(rect.height, 220);
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+          canvas.width = Math.floor(width * dpr);
+          canvas.height = Math.floor(height * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          renderFrame(elapsedSeconds, width, height);
+        }
+
+        function formatTime(sec) {
+          const s = Math.floor(Math.max(0, Math.min(TOTAL_DURATION, sec)));
+          const mins = String(Math.floor(s / 60)).padStart(2, "0");
+          const secs = String(s % 60).padStart(2, "0");
+          return `${mins}:${secs}`;
+        }
+
+        function renderFrame(t, w, h) {
+          // Safe fallback dimensions if called before layout settles
+          if (!w || !h) {
+            const rect = stageBox.getBoundingClientRect();
+            w = Math.max(rect.width, 640);
+            h = Math.max(rect.height, 360);
+          }
+
+          const chapterIdx = t < 15 ? 0 : t < 30 ? 1 : 2;
+          const chapter = CHAPTERS[chapterIdx];
+          const localT = t - chapter.start; // 0..15 within chapter
+
+          // Background gradient
+          const bgGrad = ctx.createLinearGradient(0, 0, w, h);
+          bgGrad.addColorStop(0, "#081120");
+          bgGrad.addColorStop(0.55, "#0F1E36");
+          bgGrad.addColorStop(1, chapterIdx === 1 ? "#2A1219" : "#162947");
+          ctx.fillStyle = bgGrad;
+          ctx.fillRect(0, 0, w, h);
+
+          // Subtle architectural grid
+          ctx.strokeStyle = "rgba(212, 175, 55, 0.06)";
+          ctx.lineWidth = 1;
+          const step = Math.max(36, Math.floor(w / 18));
+          for (let gx = 0; gx < w; gx += step) {
+            ctx.beginPath();
+            ctx.moveTo(gx, 0);
+            ctx.lineTo(gx, h);
+            ctx.stroke();
+          }
+
+          const cx = w * 0.5;
+          const cy = h * 0.43;
+          const scale = Math.min(w / 760, h / 420);
+
+          // Animated Orbital Rings
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.rotate(t * 0.18);
+          ctx.strokeStyle = "rgba(212, 175, 55, 0.25)";
+          ctx.lineWidth = 1.5;
+          ctx.setLineDash([6, 6]);
+          ctx.beginPath();
+          ctx.arc(0, 0, 108 * scale, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
+
+          // Chapter-Specific Vector Artwork
+          ctx.save();
+          ctx.translate(cx, cy);
+
+          if (chapterIdx === 0) {
+            // Chapter 1: BPUPKI Pillars & Rising Golden Star
+            const rise = Math.min(1, localT / 1.5);
+            ctx.fillStyle = "#FAF7F2";
+            [-54, -18, 18, 54].forEach((px) => {
+              ctx.fillRect((px - 5) * scale, (-20 + (1 - rise) * 20) * scale, 10 * scale, 56 * scale);
+            });
+            // Roof Pediment
+            ctx.beginPath();
+            ctx.moveTo(-72 * scale, -22 * scale);
+            ctx.lineTo(0, -56 * scale);
+            ctx.lineTo(72 * scale, -22 * scale);
+            ctx.closePath();
+            ctx.fillStyle = "#D4AF37";
+            ctx.fill();
+            // Base
+            ctx.fillStyle = "#B8292F";
+            ctx.fillRect(-76 * scale, 36 * scale, 152 * scale, 10 * scale);
+          } else if (chapterIdx === 1) {
+            // Chapter 2: Five Connected Principles Pentagon Nodes
+            const labels = ["1", "2", "3", "4", "5"];
+            const radius = 64 * scale;
+            ctx.strokeStyle = "#D4AF37";
+            ctx.lineWidth = 2.5;
+            ctx.beginPath();
+            for (let i = 0; i < 5; i++) {
+              const angle = -Math.PI / 2 + (i * Math.PI * 2) / 5 + Math.sin(t * 0.8) * 0.05;
+              const nx = Math.cos(angle) * radius;
+              const ny = Math.sin(angle) * radius;
+              if (i === 0) ctx.moveTo(nx, ny);
+              else ctx.lineTo(nx, ny);
+            }
+            ctx.closePath();
+            ctx.stroke();
+
+            for (let i = 0; i < 5; i++) {
+              const angle = -Math.PI / 2 + (i * Math.PI * 2) / 5 + Math.sin(t * 0.8) * 0.05;
+              const nx = Math.cos(angle) * radius;
+              const ny = Math.sin(angle) * radius;
+              ctx.beginPath();
+              ctx.arc(nx, ny, 18 * scale, 0, Math.PI * 2);
+              ctx.fillStyle = i % 2 === 0 ? "#B8292F" : "#D4AF37";
+              ctx.fill();
+              ctx.fillStyle = i % 2 === 0 ? "#FFFFFF" : "#0B1628";
+              ctx.font = `800 ${Math.max(11, Math.round(13 * scale))}px "Plus Jakarta Sans", sans-serif`;
+              ctx.textAlign = "center";
+              ctx.textBaseline = "middle";
+              ctx.fillText(labels[i], nx, ny);
+            }
+          } else {
+            // Chapter 3: Digital Network & Youth Pulse
+            const pulse = 1 + Math.sin(t * 3) * 0.06;
+            ctx.scale(pulse, pulse);
+            ctx.strokeStyle = "rgba(212, 175, 55, 0.45)";
+            ctx.lineWidth = 2;
+            [38, 62, 86].forEach((r) => {
+              ctx.beginPath();
+              ctx.arc(0, 0, r * scale, 0, Math.PI * 2);
+              ctx.stroke();
+            });
+            ctx.beginPath();
+            ctx.arc(0, 0, 26 * scale, 0, Math.PI * 2);
+            ctx.fillStyle = "#B8292F";
+            ctx.fill();
+            ctx.fillStyle = "#F6E27A";
+            ctx.font = `800 ${Math.max(11, Math.round(13 * scale))}px "Plus Jakarta Sans", sans-serif`;
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText("GEN Z", 0, 0);
+          }
+          ctx.restore();
+
+          // Top Chapter Badge & Title on Canvas
+          ctx.fillStyle = "#D4AF37";
+          ctx.font = `700 ${Math.max(10, Math.round(12 * scale))}px "Plus Jakarta Sans", sans-serif`;
+          ctx.textAlign = "center";
+          ctx.fillText(chapter.badge, cx, Math.max(26, h * 0.1));
+
+          ctx.fillStyle = "#FAF7F2";
+          ctx.font = `700 ${Math.max(15, Math.round(22 * scale))}px "Playfair Display", Georgia, serif`;
+          ctx.fillText(chapter.heading, cx, Math.max(48, h * 0.17));
+        }
+
+        function syncUI() {
+          const chapterIdx = elapsedSeconds < 15 ? 0 : elapsedSeconds < 30 ? 1 : 2;
+          const pct = (elapsedSeconds / TOTAL_DURATION) * 100;
+
+          if (progressFill) progressFill.style.width = `${pct}%`;
+          if (progressTrack) progressTrack.setAttribute("aria-valuenow", String(Math.floor(elapsedSeconds)));
+          if (timeLabel) timeLabel.textContent = `${formatTime(elapsedSeconds)} / 00:45`;
+          if (subtitleText) subtitleText.textContent = CHAPTERS[chapterIdx].subtitle;
+
+          chapterChips.forEach((chip, i) => {
+            chip.classList.toggle("active", i === chapterIdx);
+          });
+
+          if (isPlaying && activeChapterSpoken !== chapterIdx) {
+            activeChapterSpoken = chapterIdx;
+            speakChapterNarration(chapterIdx);
+          }
+        }
+
+        function tick(timestamp) {
+          if (!isPlaying) return;
+          if (lastTimestamp === null) lastTimestamp = timestamp;
+          const dt = (timestamp - lastTimestamp) / 1000;
+          lastTimestamp = timestamp;
+
+          elapsedSeconds += dt;
+          if (elapsedSeconds >= TOTAL_DURATION) {
+            elapsedSeconds = TOTAL_DURATION;
+            pauseDocumentary();
+            playPauseLabel.textContent = "Putar Ulang";
+            playPauseIcon.textContent = "↻";
+          }
+
+          syncUI();
+          const rect = stageBox.getBoundingClientRect();
+          renderFrame(elapsedSeconds, rect.width, rect.height);
+
+          if (isPlaying) {
+            requestAnimationFrame(tick);
+          }
+        }
+
+        function playDocumentary() {
+          markExplored("video-played");
+          if (elapsedSeconds >= TOTAL_DURATION) {
+            elapsedSeconds = 0;
+            activeChapterSpoken = -1;
+          }
+          if (posterOverlay) posterOverlay.classList.add("hidden");
+          isPlaying = true;
+          lastTimestamp = null;
+          playPauseIcon.textContent = "❚❚";
+          playPauseLabel.textContent = "Jeda";
+          startAmbientMusic();
+          syncUI();
+          requestAnimationFrame(tick);
+        }
+
+        function pauseDocumentary() {
+          isPlaying = false;
+          lastTimestamp = null;
+          playPauseIcon.textContent = "▶";
+          playPauseLabel.textContent = "Putar";
+          stopAmbientMusic();
+          if ("speechSynthesis" in window) {
+            try { window.speechSynthesis.cancel(); } catch (e) {}
+          }
+        }
+
+        // Event Listeners
+        if (startPosterBtn) {
+          startPosterBtn.addEventListener("click", playDocumentary);
+        }
+
+        if (btnPlayPause) {
+          btnPlayPause.addEventListener("click", () => {
+            if (isPlaying) pauseDocumentary();
+            else playDocumentary();
+          });
+        }
+
+        if (btnRestart) {
+          btnRestart.addEventListener("click", () => {
+            elapsedSeconds = 0;
+            activeChapterSpoken = -1;
+            playDocumentary();
+          });
+        }
+
+        if (btnMute) {
+          btnMute.addEventListener("click", () => {
+            isMuted = !isMuted;
+            btnMute.textContent = isMuted ? "🔇 Suara: Bisukan" : "🔊 Suara: Aktif";
+            if (masterGain && audioCtx) {
+              masterGain.gain.value = isMuted ? 0 : 0.08;
+            }
+            if (isMuted && "speechSynthesis" in window) {
+              try { window.speechSynthesis.cancel(); } catch (e) {}
+            } else if (!isMuted && isPlaying) {
+              const ch = elapsedSeconds < 15 ? 0 : elapsedSeconds < 30 ? 1 : 2;
+              speakChapterNarration(ch);
+            }
+          });
+        }
+
+        if (progressTrack) {
+          progressTrack.addEventListener("click", (e) => {
+            const rect = progressTrack.getBoundingClientRect();
+            const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+            elapsedSeconds = ratio * TOTAL_DURATION;
+            activeChapterSpoken = -1;
+            if (posterOverlay) posterOverlay.classList.add("hidden");
+            syncUI();
+            const stageRect = stageBox.getBoundingClientRect();
+            renderFrame(elapsedSeconds, stageRect.width, stageRect.height);
+          });
+        }
+
+        chapterChips.forEach((chip) => {
+          chip.addEventListener("click", () => {
+            const idx = Number(chip.getAttribute("data-chapter"));
+            markExplored(`chapter-${idx}`);
+            elapsedSeconds = idx * 15 + 0.1;
+            activeChapterSpoken = -1;
+            playDocumentary();
+          });
+        });
+
+        window.addEventListener("resize", resizeCanvas);
+        resizeCanvas();
+      })();
+
+      /* ------------------------------------------------------------------------
+         6. HISTORICAL TIMELINE ENGINE
+         ------------------------------------------------------------------------ */
+      const timelineNodes = document.querySelectorAll(".timeline-node");
+      const prevHistoryBtn = document.getElementById("prev-history-btn");
+      const nextHistoryBtn = document.getElementById("next-history-btn");
+
+      function renderHistory(index) {
+        state.historyIdx = index;
+        const item = HISTORY_EVENTS[index];
+        markExplored(`hist-${index}`);
+
+        timelineNodes.forEach((node, i) => {
+          const active = i === index;
+          node.classList.toggle("active", active);
+          node.setAttribute("aria-selected", String(active));
+        });
+
+        document.getElementById("hist-date-badge").textContent = item.date;
+        document.getElementById("hist-title").textContent = item.title;
+        document.getElementById("hist-desc").textContent = item.desc;
+        document.getElementById("history-step-label").textContent = `Peristiwa ${index + 1} dari ${HISTORY_EVENTS.length}`;
+
+        const figuresContainer = document.getElementById("hist-figures");
+        figuresContainer.innerHTML = item.figures
+          .map((fig) => `<span class="figure-chip">${fig}</span>`)
+          .join("");
+
+        const artPanel = document.getElementById("timeline-art");
+        artPanel.innerHTML = `
+          <div>
+            <span class="bento-tag" style="background: rgba(212,175,55,0.2); color: var(--gold-400);">${item.eraTag}</span>
+            <h4 style="font-family: var(--font-display); font-size: 1.35rem; color: var(--ivory-100);">Arsip Sejarah 1945</h4>
+          </div>
+          <div style="margin: 1.25rem 0;">${item.svgArt}</div>
+          <p style="font-size: 0.82rem; color: rgba(250,247,242,0.72);">
+            Sumber: Dokumentasi Sejarah BPUPKI &amp; PPKI (ANRI / BPIP)
+          </p>
+        `;
+      }
+
+      timelineNodes.forEach((node) => {
+        node.addEventListener("click", () => {
+          renderHistory(Number(node.getAttribute("data-index")));
+        });
+      });
+
+      prevHistoryBtn.addEventListener("click", () => {
+        const nextIdx = (state.historyIdx - 1 + HISTORY_EVENTS.length) % HISTORY_EVENTS.length;
+        renderHistory(nextIdx);
+      });
+
+      nextHistoryBtn.addEventListener("click", () => {
+        const nextIdx = (state.historyIdx + 1) % HISTORY_EVENTS.length;
+        renderHistory(nextIdx);
+      });
+
+      renderHistory(0);
+
+      /* ------------------------------------------------------------------------
+         7. FIVE SILA EXPLORER (5 DISTINCT VISUAL LAYOUTS)
+         ------------------------------------------------------------------------ */
+      const silaTabs = document.querySelectorAll(".sila-tab-btn");
+      const silaStage = document.getElementById("sila-stage");
+      const prevSilaBtn = document.getElementById("prev-sila-btn");
+      const nextSilaBtn = document.getElementById("next-sila-btn");
+      const silaIndicatorText = document.getElementById("sila-indicator-text");
+
+      function renderSila(index) {
+        state.silaIdx = index;
+        const s = SILA_DATA[index];
+        markExplored(`sila-${index}`);
+
+        silaTabs.forEach((tab, i) => {
+          const active = i === index;
+          tab.classList.toggle("active", active);
+          tab.setAttribute("aria-selected", String(active));
+        });
+
+        silaIndicatorText.textContent = `Sila ke-${s.number} dari 5`;
+
+        const coreValuesList = s.coreValues.map((v) => `<li>${v}</li>`).join("");
+        const examplesList = s.dailyExamples.map((e) => `<li>${e}</li>`).join("");
+
+        let html = "";
+
+        if (s.layoutType === 1) {
+          html = `
+            <div class="sila-layout-1">
+              <div class="sila-hero-center">
+                <div class="sila-emblem-box">${s.svg}</div>
+                <span class="bento-tag" style="background: rgba(212,175,55,0.2); color: var(--gold-400);">
+                  Sila Ke-1 • Simbol: ${s.symbolName}
+                </span>
+                <h3 style="font-family: var(--font-display); font-size: clamp(1.65rem, 3vw, 2.35rem); margin-top: 0.35rem;">
+                  “${s.bunyi}”
+                </h3>
+              </div>
+              <div class="sila-columns-3">
+                <div class="sila-detail-card">
+                  <h4>Makna Simbol</h4>
+                  <p style="font-size: 0.94rem; color: var(--gray-700);">${s.symbolMeaning}</p>
+                </div>
+                <div class="sila-detail-card">
+                  <h4>Nilai-Nilai Terkandung</h4>
+                  <ul class="bento-list" style="color: var(--gray-700);">${coreValuesList}</ul>
+                </div>
+                <div style="display: grid; gap: 1rem;">
+                  <div class="sila-detail-card">
+                    <h4>Penerapan Sehari-hari</h4>
+                    <ul class="bento-list" style="color: var(--gray-700);">${examplesList}</ul>
+                  </div>
+                  <div class="gen-z-callout">
+                    <h4>Relevansi Generasi Muda</h4>
+                    <p style="font-size: 0.9rem; color: var(--navy-800);">${s.youthRelevance}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        } else if (s.layoutType === 2) {
+          html = `
+            <div class="sila-layout-2">
+              <div class="sila-side-pillar">
+                <div>
+                  <span class="bento-tag" style="background: rgba(255,255,255,0.16); color: var(--gold-400);">
+                    Sila Ke-2
+                  </span>
+                  <div style="margin: 1.25rem 0;">${s.svg}</div>
+                  <p style="font-size: 0.85rem; opacity: 0.85; text-transform: uppercase; letter-spacing: 0.08em;">
+                    Simbol: ${s.symbolName}
+                  </p>
+                  <h3 style="font-family: var(--font-display); font-size: 1.75rem; margin-top: 0.5rem; line-height: 1.25;">
+                    “${s.bunyi}”
+                  </h3>
+                </div>
+                <div style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.2); font-size: 0.85rem;">
+                  Mata rantai tak terputus melambangkan solidaritas kemanusiaan lintas generasi.
+                </div>
+              </div>
+              <div class="sila-main-body">
+                <div class="sila-detail-card">
+                  <h4>Makna Filosofis Simbol</h4>
+                  <p style="font-size: 0.95rem; color: var(--gray-700);">${s.symbolMeaning}</p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem;">
+                  <div class="sila-detail-card">
+                    <h4>Butir Nilai Utama</h4>
+                    <ul class="bento-list" style="color: var(--gray-700);">${coreValuesList}</ul>
+                  </div>
+                  <div class="sila-detail-card">
+                    <h4>Contoh Praktik Nyata</h4>
+                    <ul class="bento-list" style="color: var(--gray-700);">${examplesList}</ul>
+                  </div>
+                </div>
+                <div class="gen-z-callout">
+                  <h4>Relevansi bagi Generasi Muda</h4>
+                  <p style="font-size: 0.92rem; color: var(--navy-800);">${s.youthRelevance}</p>
+                </div>
+              </div>
+            </div>
+          `;
+        } else if (s.layoutType === 3) {
+          html = `
+            <div class="sila-layout-3">
+              <div class="canopy-banner">
+                <div style="width: 96px; height: 96px; border-radius: 20px; background: var(--ivory-100); border: 1.5px solid var(--navy-800); display: grid; place-items: center; flex-shrink: 0;">
+                  ${s.svg}
+                </div>
+                <div style="flex: 1; min-width: 240px;">
+                  <span class="bento-tag" style="background: var(--red-soft); color: var(--red-600);">
+                    Sila Ke-3 • Simbol: ${s.symbolName}
+                  </span>
+                  <h3 style="font-family: var(--font-display); font-size: clamp(1.6rem, 2.8vw, 2.2rem); color: var(--navy-800);">
+                    “${s.bunyi}”
+                  </h3>
+                </div>
+              </div>
+              <div class="canopy-grid">
+                <div style="display: grid; gap: 1.25rem;">
+                  <div class="sila-detail-card">
+                    <h4>Makna Simbol</h4>
+                    <p style="font-size: 0.95rem; color: var(--gray-700);">${s.symbolMeaning}</p>
+                  </div>
+                  <div class="gen-z-callout">
+                    <h4>Relevansi Generasi Muda</h4>
+                    <p style="font-size: 0.92rem; color: var(--navy-800);">${s.youthRelevance}</p>
+                  </div>
+                </div>
+                <div style="display: grid; gap: 1.25rem;">
+                  <div class="sila-detail-card">
+                    <h4>Nilai-Nilai Terkandung</h4>
+                    <ul class="bento-list" style="color: var(--gray-700);">${coreValuesList}</ul>
+                  </div>
+                  <div class="sila-detail-card">
+                    <h4>Penerapan dalam Keseharian</h4>
+                    <ul class="bento-list" style="color: var(--gray-700);">${examplesList}</ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        } else if (s.layoutType === 4) {
+          html = `
+            <div class="sila-layout-4">
+              <div class="forum-top">
+                <div>
+                  <span class="bento-tag" style="background: var(--red-soft); color: var(--red-600);">
+                    Sila Ke-4 • Simbol: ${s.symbolName}
+                  </span>
+                  <h3 style="font-family: var(--font-display); font-size: clamp(1.45rem, 2.5vw, 1.95rem); color: var(--navy-800); margin-bottom: 0.75rem;">
+                    “${s.bunyi}”
+                  </h3>
+                  <p style="font-size: 0.95rem; color: var(--gray-700);">${s.symbolMeaning}</p>
+                </div>
+                <div style="background: var(--red-600); border-radius: var(--radius-lg); padding: 1.75rem; display: grid; place-items: center; text-align: center; color: var(--white);">
+                  ${s.svg}
+                  <span style="margin-top: 0.65rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;">
+                    Musyawarah Mufakat
+                  </span>
+                </div>
+              </div>
+              <div class="forum-bottom">
+                <div class="sila-detail-card" style="background: var(--ivory-100);">
+                  <h4>Nilai-Nilai Demokrasi Pancasila</h4>
+                  <ul class="bento-list" style="color: var(--gray-700);">${coreValuesList}</ul>
+                </div>
+                <div style="display: grid; gap: 1rem;">
+                  <div class="sila-detail-card" style="background: var(--ivory-100);">
+                    <h4>Implementasi Sehari-hari</h4>
+                    <ul class="bento-list" style="color: var(--gray-700);">${examplesList}</ul>
+                  </div>
+                  <div class="gen-z-callout">
+                    <h4>Relevansi bagi Generasi Muda</h4>
+                    <p style="font-size: 0.91rem; color: var(--navy-800);">${s.youthRelevance}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        } else {
+          html = `
+            <div class="sila-layout-5">
+              <div class="equilibrium-header">
+                <div style="max-width: 650px;">
+                  <span class="bento-tag" style="background: rgba(212,175,55,0.2); color: var(--gold-400);">
+                    Sila Ke-5 • Simbol: ${s.symbolName}
+                  </span>
+                  <h3 style="font-family: var(--font-display); font-size: clamp(1.55rem, 2.8vw, 2.15rem);">
+                    “${s.bunyi}”
+                  </h3>
+                </div>
+                <div style="background: var(--white); padding: 0.9rem; border-radius: 18px;">
+                  ${s.svg}
+                </div>
+              </div>
+              <div class="equilibrium-scales">
+                <div class="sila-detail-card">
+                  <h4>Filosofi Pangan &amp; Sandang</h4>
+                  <p style="font-size: 0.95rem; color: var(--gray-700); margin-bottom: 1rem;">${s.symbolMeaning}</p>
+                  <h4>Nilai-Nilai Terkandung</h4>
+                  <ul class="bento-list" style="color: var(--gray-700);">${coreValuesList}</ul>
+                </div>
+                <div style="display: grid; gap: 1.25rem;">
+                  <div class="sila-detail-card">
+                    <h4>Contoh Penerapan Sehari-hari</h4>
+                    <ul class="bento-list" style="color: var(--gray-700);">${examplesList}</ul>
+                  </div>
+                  <div class="gen-z-callout">
+                    <h4>Relevansi Generasi Muda</h4>
+                    <p style="font-size: 0.92rem; color: var(--navy-800);">${s.youthRelevance}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+
+        silaStage.innerHTML = html;
+      }
+
+      silaTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          renderSila(Number(tab.getAttribute("data-sila")));
+        });
+      });
+
+      prevSilaBtn.addEventListener("click", () => {
+        renderSila((state.silaIdx - 1 + SILA_DATA.length) % SILA_DATA.length);
+      });
+
+      nextSilaBtn.addEventListener("click", () => {
+        renderSila((state.silaIdx + 1) % SILA_DATA.length);
+      });
+
+      renderSila(0);
+
+      /* ------------------------------------------------------------------------
+         8. GARUDA EXPLORER — HOTSPOT INSPECTOR
+         ------------------------------------------------------------------------ */
+      const hotspotPins = document.querySelectorAll(".hotspot-pin");
+      const hotspotPills = document.querySelectorAll(".hotspot-pill");
+
+      function selectHotspot(index) {
+        state.hotspotIdx = index;
+        const item = GARUDA_HOTSPOTS[index];
+        markExplored(`hs-${index}`);
+
+        hotspotPins.forEach((pin, i) => pin.classList.toggle("active", i === index));
+        hotspotPills.forEach((pill, i) => pill.classList.toggle("active", i === index));
+
+        document.getElementById("hs-category").textContent = item.tag;
+        document.getElementById("hs-title").textContent = item.title;
+        document.getElementById("hs-desc").textContent = item.desc;
+        document.getElementById("hs-location").textContent = item.location;
+        document.getElementById("hs-value").textContent = item.value;
+      }
+
+      hotspotPins.forEach((pin) => {
+        pin.addEventListener("click", () => {
+          selectHotspot(Number(pin.getAttribute("data-hotspot")));
+        });
+      });
+
+      hotspotPills.forEach((pill) => {
+        pill.addEventListener("click", () => {
+          selectHotspot(Number(pill.getAttribute("data-hotspot")));
+        });
+      });
+
+      /* ------------------------------------------------------------------------
+         9. PANCASILA IN ACTION — SCENARIO SIMULATOR
+         ------------------------------------------------------------------------ */
+      const categoryBtns = document.querySelectorAll(".cat-btn");
+      const scenarioContainer = document.getElementById("scenario-container");
+
+      function renderScenario(catIndex) {
+        state.scenarioCatIdx = catIndex;
+        const sc = SCENARIO_DATA[catIndex];
+        markExplored(`scen-${catIndex}`);
+
+        categoryBtns.forEach((btn, i) => {
+          const active = i === catIndex;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-selected", String(active));
+        });
+
+        scenarioContainer.innerHTML = `
+          <span class="bento-tag" style="background: var(--gold-soft); color: var(--navy-800);">${sc.silaRef}</span>
+          <h3 style="font-family: var(--font-display); font-size: clamp(1.3rem, 2.2vw, 1.65rem); margin-bottom: 0.75rem;">
+            Studi Kasus: ${sc.category}
+          </h3>
+          <p style="font-size: 1.02rem; color: var(--gray-700); line-height: 1.7;">
+            ${sc.situation}
+          </p>
+          <div class="scenario-options" id="scenario-options-list">
+            ${sc.options
+              .map(
+                (opt, idx) => `
+              <button type="button" class="scenario-opt-btn" data-opt="${idx}">
+                <span class="opt-letter">${String.fromCharCode(65 + idx)}</span>
+                <span>${opt.text}</span>
+              </button>
+            `
+              )
+              .join("")}
+          </div>
+          <div class="scenario-feedback" id="scenario-feedback-box" aria-live="polite"></div>
+        `;
+
+        const optBtns = scenarioContainer.querySelectorAll(".scenario-opt-btn");
+        const feedbackBox = document.getElementById("scenario-feedback-box");
+
+        optBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const chosenIdx = Number(btn.getAttribute("data-opt"));
+            const chosen = sc.options[chosenIdx];
+
+            optBtns.forEach((b) => {
+              b.classList.remove("selected-best", "selected-warn", "selected-bad");
+            });
+
+            if (chosen.verdict === "best") btn.classList.add("selected-best");
+            else if (chosen.verdict === "warn") btn.classList.add("selected-warn");
+            else btn.classList.add("selected-bad");
+
+            feedbackBox.classList.add("visible");
+            feedbackBox.style.borderLeftColor =
+              chosen.verdict === "best" ? "#15803D" : chosen.verdict === "warn" ? "#B45309" : "#B8292F";
+            feedbackBox.innerHTML = `
+              <strong style="display: block; margin-bottom: 0.35rem; color: var(--navy-800);">
+                Evaluasi Sikap: ${chosen.label}
+              </strong>
+              <p style="font-size: 0.94rem; color: var(--gray-700);">${chosen.explanation}</p>
+            `;
+          });
+        });
+      }
+
+      categoryBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          renderScenario(Number(btn.getAttribute("data-cat")));
+        });
+      });
+
+      renderScenario(0);
+
+      /* ------------------------------------------------------------------------
+         10. INTERACTIVE 10-QUESTION QUIZ ENGINE
+         ------------------------------------------------------------------------ */
+      const quizBody = document.getElementById("quiz-body");
+      const quizProgressText = document.getElementById("quiz-progress-text");
+      const quizScoreBadge = document.getElementById("quiz-score-badge");
+      const quizProgressFill = document.getElementById("quiz-progress-fill");
+
+      function renderQuizQuestion() {
+        const qIndex = state.quizIdx;
+        const total = QUIZ_QUESTIONS.length;
+        const currentQ = QUIZ_QUESTIONS[qIndex];
+        state.quizAnswered = false;
+
+        quizProgressText.textContent = `Pertanyaan ${qIndex + 1} dari ${total}`;
+        quizScoreBadge.textContent = `Skor Sementara: ${state.quizScore * 10}`;
+        quizProgressFill.style.width = `${((qIndex + 1) / total) * 100}%`;
+
+        quizBody.innerHTML = `
+          <h3 class="quiz-question-text">${qIndex + 1}. ${currentQ.q}</h3>
+          <div class="quiz-options-grid" id="quiz-options-grid">
+            ${currentQ.options
+              .map(
+                (opt, i) => `
+              <button type="button" class="quiz-option" data-qopt="${i}">
+                <span class="opt-letter">${String.fromCharCode(65 + i)}</span>
+                <span>${opt}</span>
+              </button>
+            `
+              )
+              .join("")}
+          </div>
+          <div class="quiz-explanation-box" id="quiz-explanation-box" aria-live="polite"></div>
+          <div class="quiz-footer-bar">
+            <button type="button" class="btn btn-primary" id="quiz-next-btn" style="display: none;">
+              ${qIndex + 1 === total ? "Lihat Hasil Akhir" : "Pertanyaan Berikutnya →"}
+            </button>
+          </div>
+        `;
+
+        const optionBtns = quizBody.querySelectorAll(".quiz-option");
+        const expBox = document.getElementById("quiz-explanation-box");
+        const nextBtn = document.getElementById("quiz-next-btn");
+
+        optionBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            if (state.quizAnswered) return;
+            state.quizAnswered = true;
+
+            const selectedIdx = Number(btn.getAttribute("data-qopt"));
+            const isCorrect = selectedIdx === currentQ.answer;
+
+            if (isCorrect) {
+              state.quizScore += 1;
+            }
+
+            state.quizUserAnswers.push({
+              question: currentQ.q,
+              userAnswer: currentQ.options[selectedIdx],
+              correctAnswer: currentQ.options[currentQ.answer],
+              isCorrect,
+              explanation: currentQ.explanation
+            });
+
+            optionBtns.forEach((b, idx) => {
+              b.disabled = true;
+              if (idx === currentQ.answer) b.classList.add("correct");
+              else if (idx === selectedIdx && !isCorrect) b.classList.add("wrong");
+            });
+
+            quizScoreBadge.textContent = `Skor Sementara: ${state.quizScore * 10}`;
+            expBox.classList.add("show");
+            expBox.innerHTML = `
+              <strong style="display: block; color: ${isCorrect ? "#15803D" : "#B8292F"}; margin-bottom: 0.3rem;">
+                ${isCorrect ? "✓ Jawaban Benar!" : "✕ Jawaban Kurang Tepat"}
+              </strong>
+              <p style="color: var(--gray-700);">${currentQ.explanation}</p>
+            `;
+
+            nextBtn.style.display = "inline-flex";
+          });
+        });
+
+        nextBtn.addEventListener("click", () => {
+          if (state.quizIdx + 1 < total) {
+            state.quizIdx += 1;
+            renderQuizQuestion();
+          } else {
+            renderQuizResults();
+          }
+        });
+      }
+
+      function renderQuizResults() {
+        markExplored("quiz-completed");
+        const finalScore = state.quizScore * 10;
+        let predicate = "Pembelajar Aktif Pancasila";
+        if (finalScore >= 90) predicate = "Duta Muda Pancasila";
+        else if (finalScore >= 70) predicate = "Penggerak Nilai Kebangsaan";
+
+        quizProgressText.textContent = "Kuis Selesai • 10 dari 10 Pertanyaan";
+        quizScoreBadge.textContent = `Skor Akhir: ${finalScore} / 100`;
+
+        quizBody.innerHTML = `
+          <div class="quiz-result-screen">
+            <div class="score-ring">
+              <strong>${finalScore}</strong>
+              <span style="font-size: 0.78rem; opacity: 0.85;">dari 100</span>
+            </div>
+            <span class="bento-tag" style="background: var(--gold-soft); color: var(--navy-800);">${predicate}</span>
+            <h3 style="font-family: var(--font-display); font-size: 1.75rem; margin-top: 0.35rem;">
+              Anda Menjawab Benar ${state.quizScore} dari 10 Pertanyaan
+            </h3>
+            <p style="color: var(--gray-700); max-width: 560px; margin: 0.65rem auto 1.5rem;">
+              Terima kasih telah menyelesaikan tantangan pemahaman Pancasila. Simak ringkasan pembahasan tiap soal di bawah ini atau ulangi kuis untuk memperdalam pemahaman Anda.
+            </p>
+            <button type="button" class="btn btn-primary" id="restart-quiz-btn">Ulangi Kuis</button>
+
+            <div class="review-list">
+              ${state.quizUserAnswers
+                .map(
+                  (item, idx) => `
+                <div class="review-item" style="border-left: 4px solid ${item.isCorrect ? "#15803D" : "#B8292F"};">
+                  <strong style="display: block; color: var(--navy-800); margin-bottom: 0.3rem;">
+                    ${idx + 1}. ${item.question}
+                  </strong>
+                  <p style="font-size: 0.86rem; color: ${item.isCorrect ? "#15803D" : "#B8292F"}; font-weight: 600;">
+                    Jawaban Anda: ${item.userAnswer} ${item.isCorrect ? "(Benar)" : `(Kunci: ${item.correctAnswer})`}
+                  </p>
+                  <p style="font-size: 0.85rem; color: var(--gray-700); margin-top: 0.3rem;">
+                    <strong>Pembahasan:</strong> ${item.explanation}
+                  </p>
+                </div>
+              `
+                )
+                .join("")}
+            </div>
+          </div>
+        `;
+
+        document.getElementById("restart-quiz-btn").addEventListener("click", () => {
+          state.quizIdx = 0;
+          state.quizScore = 0;
+          state.quizUserAnswers = [];
+          renderQuizQuestion();
+        });
+      }
+
+      renderQuizQuestion();
+
+      /* ------------------------------------------------------------------------
+         11. REFLECTION PLEDGE INTERACTION
+         ------------------------------------------------------------------------ */
+      const pledgeBtns = document.querySelectorAll(".pledge-btn");
+      const pledgeStatus = document.getElementById("pledge-status");
+
+      pledgeBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          pledgeBtns.forEach((b) => b.classList.remove("committed"));
+          btn.classList.add("committed");
+          markExplored("reflection-pledge");
+          const pledgeText = btn.getAttribute("data-pledge");
+          pledgeStatus.textContent = `Komitmen tercatat: “${pledgeText}”. Mari hidupkan Pancasila mulai hari ini!`;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
